@@ -1,40 +1,50 @@
-name: Deploy to GoDaddy
+name: Deploy to GoDaddy via cPanel API
 
 on:
   push:
     branches:
       - main
       - master
+  workflow_dispatch:
 
 jobs:
   web-deploy:
     name: Build and Deploy
     runs-on: ubuntu-latest
+
     steps:
-      - name: Checkout Code
-        uses: actions/checkout@v4
+    - name: Checkout Code
+      uses: actions/checkout@v4
       
-      - name: Setup Node.js
-        uses: actions/setup-node@v4
-        with:
-          node-version: '20'
-          cache: 'npm'
+    - name: Setup Node.js
+      uses: actions/setup-node@v4
+      with:
+        node-version: '20'
+        cache: 'npm'
 
-      - name: Install Dependencies
-        run: npm install
+    - name: Install Dependencies
+      run: npm ci
 
-      - name: Build Project
-        run: npm run build
-        env:
-          # If your production build needs specific environment variables, define them here
-          NEXT_PUBLIC_API_BASE_URL: https://aiitzone.com/api
+    - name: Build Project
+      run: npm run build
+      env:
+        NODE_ENV: production
 
-      - name: Deploy to GoDaddy via FTP
-        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
-        with:
-          server: ${{ secrets.FTP_SERVER }}
-          username: ${{ secrets.FTP_USERNAME }}
-          password: ${{ secrets.FTP_PASSWORD }}
-          local-dir: ./out/
-          server-dir: /public_html/   # Change this if your website is hosted in a subfolder on GoDaddy
-          dangerous-clean-slate: false # Set to true ONLY if you want to delete files on the server that are not in the 'out' folder
+    - name: Zip build output
+      run: |
+        cd out
+        zip -r ../deploy.zip ./*
+        cd ..
+
+    - name: Upload to GoDaddy cPanel
+      run: |
+        echo "Uploading deploy.zip to cPanel..."
+        curl -s -S -H "Authorization: Basic $(echo -n '${{ secrets.CPANEL_USERNAME }}:${{ secrets.CPANEL_PASSWORD }}' | base64)" \
+             -F "file-1=@deploy.zip" \
+             "https://${{ secrets.CPANEL_DOMAIN }}:2083/execute/Fileman/upload_files?dir=/home/${{ secrets.CPANEL_USERNAME }}/public_html"
+             
+    - name: Extract files on GoDaddy
+      run: |
+        echo "Extracting deploy.zip on server..."
+        curl -s -S -H "Authorization: Basic $(echo -n '${{ secrets.CPANEL_USERNAME }}:${{ secrets.CPANEL_PASSWORD }}' | base64)" \
+             "https://${{ secrets.CPANEL_DOMAIN }}:2083/execute/Fileman/extract?sourcefiles=deploy.zip&dir=/home/${{ secrets.CPANEL_USERNAME }}/public_html"
