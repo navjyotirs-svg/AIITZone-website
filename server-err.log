@@ -1,0 +1,20 @@
+ ⨯ Error: Cannot find module './1331.js'
+Require stack:
+- D:\IT Company\NGSPL IT COMPANY\.next\server\webpack-runtime.js
+- D:\IT Company\NGSPL IT COMPANY\.next\server\app\favicon.ico\route.js
+- D:\IT Company\NGSPL IT COMPANY\node_modules\next\dist\server\require.js
+- D:\IT Company\NGSPL IT COMPANY\node_modules\next\dist\server\load-components.js
+- D:\IT Company\NGSPL IT COMPANY\node_modules\next\dist\build\utils.js
+- D:\IT Company\NGSPL IT COMPANY\node_modules\next\dist\build\swc\options.js
+- D:\IT Company\NGSPL IT COMPANY\node_modules\next\dist\build\swc\index.js
+- D:\IT Company\NGSPL IT COMPANY\node_modules\next\dist\build\analysis\parse-module.js
+- D:\IT Company\NGSPL IT COMPANY\node_modules\next\dist\build\analysis\get-page-static-info.js
+- D:\IT Company\NGSPL IT COMPANY\node_modules\next\dist\server\lib\router-utils\setup-dev-bundler.js
+- D:\IT Company\NGSPL IT COMPANY\node_modules\next\dist\server\lib\router-server.js
+- D:\IT Company\NGSPL IT COMPANY\node_modules\next\dist\server\lib\start-server.js
+    at <unknown> (D:\IT Company\NGSPL IT COMPANY\.next\server\app\page.js:8:26783)
+    at Object.<anonymous> (D:\IT Company\NGSPL IT COMPANY\.next\server\app\page.js:8:26871) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array],
+  page: '/'
+}

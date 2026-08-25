@@ -1,0 +1,105 @@
+const envUrl = process.env.NEXT_PUBLIC_SITE_URL?.trim();
+
+/** Single canonical Production hostname (non-www). All canonicals, sitemap, robots and OG URLs derive from this. */
+export const siteUrl = stripTrailingSlashUrl(envUrlOrFallback(envUrl));
+
+export const brand = "AIITZone";
+
+export const brandLegal = "Navjyoti Global Solutions Pvt. Ltd.";
+
+export const brandShort = "AIITZone";
+
+export const tagline = "AI, Software & Digital Solutions";
+
+export const defaultOgImage = "/images/custom-software-development-premium.webp";
+export const defaultOgImageAlt = `${brand} — AI, Software & Digital Solutions`;
+
+// Centralized site configuration — single source for domain/brand (STEP 2)
+export const siteConfig = {
+  siteName: brand,
+  siteUrl,
+  brandName: brand,
+  brandLegal,
+  canonicalBase: siteUrl,
+  defaultTitle: `${brand} | AIITZone Software Development & Digital Solutions`,
+  defaultDescription:
+    "Welcome to AIITZone. AIITZone delivers AI solutions, enterprise software, HRMS, ERP, custom web and app development, digital automation, SEO and technology services for businesses in India and globally.",
+} as const;
+
+export const companyContact = {
+  legalName: brandLegal,
+  phone: "+91 84485 55350",
+  email: "future.navjyoti@gmail.com",
+  streetAddress: "Gurugram, Haryana, India",
+  city: "Gurugram",
+  region: "Haryana",
+  postalCode: "122003",
+  country: "IN",
+  geoLatitude: 28.4595,
+  geoLongitude: 77.0266,
+};
+
+function envUrlOrFallback(v?: string): string {
+  if (v) return /^https?:\/\//.test(v) ? v : `https://${v}`;
+  return "https://aiitzone.com";
+}
+
+function stripTrailingSlashUrl(url: string) {
+  return url.replace(/\/+$/, "");
+}
+
+// Helpers used by createMetadata across the app.
+export function absoluteUrl(path = "/") {
+  const p = path.startsWith("/") ? path : `/${path}`;
+  return `${siteUrl}${p === "/" ? "" : p}`;
+}
+
+export type PageSeoOptions = {
+  title: string;
+  description: string;
+  /** Canonical path, e.g. "/services/erp-software". Resolved against siteUrl. */
+  path: string;
+  /** Absolute or root-relative OG image URL. */
+  ogImage?: string;
+  ogType?: "website" | "article";
+  noIndex?: boolean;
+};
+
+/**
+ * Builds consistent Metadata for a public page: unique title (template adds the
+ * brand suffix once), unique description, self canonical, robots, OG and Twitter.
+ */
+export function createPageMetadata({
+  title,
+  description,
+  path,
+  ogImage = defaultOgImage,
+  ogType = "website",
+  noIndex = false,
+}: PageSeoOptions): import("next").Metadata {
+  const canonicalPath = path === "/" ? "/" : path.startsWith("/") ? path : `/${path}`;
+  const canonical = absoluteUrl(canonicalPath);
+  const image = ogImage.startsWith("http") ? ogImage : absoluteUrl(ogImage);
+
+  return {
+    title,
+    description,
+    alternates: { canonical: canonicalPath },
+    robots: noIndex ? { index: false, follow: true } : { index: true, follow: true },
+    openGraph: {
+      title,
+      description,
+      url: canonical,
+      siteName: brand,
+      locale: "en_IN",
+      type: ogType,
+      images: [{ url: image, width: 1200, height: 630, alt: defaultOgImageAlt }],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description,
+      images: [image],
+    },
+  };
+}

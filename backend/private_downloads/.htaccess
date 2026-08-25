@@ -1,0 +1,3 @@
+# Deny direct access to private downloads
+Options -Indexes
+Require all denied

@@ -1,0 +1,2902 @@
+{
+  "generatedAt": "2026-07-28T12:51:10.802Z",
+  "imagePolicy": {
+    "targetAspectRatio": "16:10",
+    "exportedWidths": [
+      480,
+      768,
+      1080,
+      1440,
+      1920
+    ],
+    "avifQuality": 60,
+    "webpQuality": 84,
+    "jpegQuality": 86,
+    "upscaling": "disabled",
+    "metadata": "stripped",
+    "sourceDirectory": "source-assets/images",
+    "productionDirectory": "public/images/responsive"
+  },
+  "assets": [
+    {
+      "slug": "accounting-software",
+      "source": "source-assets/images/accounting-software-source.webp",
+      "originalPublicSource": "public/images/accounting-software-premium.webp",
+      "sourceResolution": "4096x2560",
+      "sourceType": "project-local generated/processed image",
+      "legalUse": "No external hotlink. Treat as project-local generated asset; owner visual/legal approval required before final launch.",
+      "checklistStatus": "technical pass, owner visual approval required",
+      "mobileSafeCrop": true,
+      "skippedWidths": [],
+      "outputs": [
+        {
+          "width": 480,
+          "height": 300,
+          "avif": "public/images/responsive/accounting-software-480.avif",
+          "webp": "public/images/responsive/accounting-software-480.webp",
+          "jpeg": "public/images/responsive/accounting-software-480.jpg"
+        },
+        {
+          "width": 768,
+          "height": 480,
+          "avif": "public/images/responsive/accounting-software-768.avif",
+          "webp": "public/images/responsive/accounting-software-768.webp",
+          "jpeg": "public/images/responsive/accounting-software-768.jpg"
+        },
+        {
+          "width": 1080,
+          "height": 675,
+          "avif": "public/images/responsive/accounting-software-1080.avif",
+          "webp": "public/images/responsive/accounting-software-1080.webp",
+          "jpeg": "public/images/responsive/accounting-software-1080.jpg"
+        },
+        {
+          "width": 1440,
+          "height": 900,
+          "avif": "public/images/responsive/accounting-software-1440.avif",
+          "webp": "public/images/responsive/accounting-software-1440.webp",
+          "jpeg": "public/images/responsive/accounting-software-1440.jpg"
+        },
+        {
+          "width": 1920,
+          "height": 1200,
+          "avif": "public/images/responsive/accounting-software-1920.avif",
+          "webp": "public/images/responsive/accounting-software-1920.webp",
+          "jpeg": "public/images/responsive/accounting-software-1920.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "ai-solutions",
+      "source": "source-assets/images/ai-solutions-source.webp",
+      "originalPublicSource": "public/images/ai-solutions-premium.webp",
+      "sourceResolution": "4096x2560",
+      "sourceType": "project-local generated/processed image",
+      "legalUse": "No external hotlink. Treat as project-local generated asset; owner visual/legal approval required before final launch.",
+      "checklistStatus": "technical pass, owner visual approval required",
+      "mobileSafeCrop": true,
+      "skippedWidths": [],
+      "outputs": [
+        {
+          "width": 480,
+          "height": 300,
+          "avif": "public/images/responsive/ai-solutions-480.avif",
+          "webp": "public/images/responsive/ai-solutions-480.webp",
+          "jpeg": "public/images/responsive/ai-solutions-480.jpg"
+        },
+        {
+          "width": 768,
+          "height": 480,
+          "avif": "public/images/responsive/ai-solutions-768.avif",
+          "webp": "public/images/responsive/ai-solutions-768.webp",
+          "jpeg": "public/images/responsive/ai-solutions-768.jpg"
+        },
+        {
+          "width": 1080,
+          "height": 675,
+          "avif": "public/images/responsive/ai-solutions-1080.avif",
+          "webp": "public/images/responsive/ai-solutions-1080.webp",
+          "jpeg": "public/images/responsive/ai-solutions-1080.jpg"
+        },
+        {
+          "width": 1440,
+          "height": 900,
+          "avif": "public/images/responsive/ai-solutions-1440.avif",
+          "webp": "public/images/responsive/ai-solutions-1440.webp",
+          "jpeg": "public/images/responsive/ai-solutions-1440.jpg"
+        },
+        {
+          "width": 1920,
+          "height": 1200,
+          "avif": "public/images/responsive/ai-solutions-1920.avif",
+          "webp": "public/images/responsive/ai-solutions-1920.webp",
+          "jpeg": "public/images/responsive/ai-solutions-1920.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "android-app-development",
+      "source": "source-assets/images/android-app-development-source.webp",
+      "originalPublicSource": "public/images/android-app-development-premium.webp",
+      "sourceResolution": "4096x2560",
+      "sourceType": "project-local generated/processed image",
+      "legalUse": "No external hotlink. Treat as project-local generated asset; owner visual/legal approval required before final launch.",
+      "checklistStatus": "technical pass, owner visual approval required",
+      "mobileSafeCrop": true,
+      "skippedWidths": [],
+      "outputs": [
+        {
+          "width": 480,
+          "height": 300,
+          "avif": "public/images/responsive/android-app-development-480.avif",
+          "webp": "public/images/responsive/android-app-development-480.webp",
+          "jpeg": "public/images/responsive/android-app-development-480.jpg"
+        },
+        {
+          "width": 768,
+          "height": 480,
+          "avif": "public/images/responsive/android-app-development-768.avif",
+          "webp": "public/images/responsive/android-app-development-768.webp",
+          "jpeg": "public/images/responsive/android-app-development-768.jpg"
+        },
+        {
+          "width": 1080,
+          "height": 675,
+          "avif": "public/images/responsive/android-app-development-1080.avif",
+          "webp": "public/images/responsive/android-app-development-1080.webp",
+          "jpeg": "public/images/responsive/android-app-development-1080.jpg"
+        },
+        {
+          "width": 1440,
+          "height": 900,
+          "avif": "public/images/responsive/android-app-development-1440.avif",
+          "webp": "public/images/responsive/android-app-development-1440.webp",
+          "jpeg": "public/images/responsive/android-app-development-1440.jpg"
+        },
+        {
+          "width": 1920,
+          "height": 1200,
+          "avif": "public/images/responsive/android-app-development-1920.avif",
+          "webp": "public/images/responsive/android-app-development-1920.webp",
+          "jpeg": "public/images/responsive/android-app-development-1920.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "automation-solutions",
+      "source": "source-assets/images/automation-solutions-source.webp",
+      "originalPublicSource": "public/images/automation-solutions-premium.webp",
+      "sourceResolution": "4096x2560",
+      "sourceType": "project-local generated/processed image",
+      "legalUse": "No external hotlink. Treat as project-local generated asset; owner visual/legal approval required before final launch.",
+      "checklistStatus": "technical pass, owner visual approval required",
+      "mobileSafeCrop": true,
+      "skippedWidths": [],
+      "outputs": [
+        {
+          "width": 480,
+          "height": 300,
+          "avif": "public/images/responsive/automation-solutions-480.avif",
+          "webp": "public/images/responsive/automation-solutions-480.webp",
+          "jpeg": "public/images/responsive/automation-solutions-480.jpg"
+        },
+        {
+          "width": 768,
+          "height": 480,
+          "avif": "public/images/responsive/automation-solutions-768.avif",
+          "webp": "public/images/responsive/automation-solutions-768.webp",
+          "jpeg": "public/images/responsive/automation-solutions-768.jpg"
+        },
+        {
+          "width": 1080,
+          "height": 675,
+          "avif": "public/images/responsive/automation-solutions-1080.avif",
+          "webp": "public/images/responsive/automation-solutions-1080.webp",
+          "jpeg": "public/images/responsive/automation-solutions-1080.jpg"
+        },
+        {
+          "width": 1440,
+          "height": 900,
+          "avif": "public/images/responsive/automation-solutions-1440.avif",
+          "webp": "public/images/responsive/automation-solutions-1440.webp",
+          "jpeg": "public/images/responsive/automation-solutions-1440.jpg"
+        },
+        {
+          "width": 1920,
+          "height": 1200,
+          "avif": "public/images/responsive/automation-solutions-1920.avif",
+          "webp": "public/images/responsive/automation-solutions-1920.webp",
+          "jpeg": "public/images/responsive/automation-solutions-1920.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "billing-software-dashboard",
+      "source": "source-assets/images/billing-software-dashboard-source.webp",
+      "originalPublicSource": "public/images/billing-software-dashboard-premium.webp",
+      "sourceResolution": "4096x2560",
+      "sourceType": "project-local generated/processed image",
+      "legalUse": "No external hotlink. Treat as project-local generated asset; owner visual/legal approval required before final launch.",
+      "checklistStatus": "technical pass, owner visual approval required",
+      "mobileSafeCrop": true,
+      "skippedWidths": [],
+      "outputs": [
+        {
+          "width": 480,
+          "height": 300,
+          "avif": "public/images/responsive/billing-software-dashboard-480.avif",
+          "webp": "public/images/responsive/billing-software-dashboard-480.webp",
+          "jpeg": "public/images/responsive/billing-software-dashboard-480.jpg"
+        },
+        {
+          "width": 768,
+          "height": 480,
+          "avif": "public/images/responsive/billing-software-dashboard-768.avif",
+          "webp": "public/images/responsive/billing-software-dashboard-768.webp",
+          "jpeg": "public/images/responsive/billing-software-dashboard-768.jpg"
+        },
+        {
+          "width": 1080,
+          "height": 675,
+          "avif": "public/images/responsive/billing-software-dashboard-1080.avif",
+          "webp": "public/images/responsive/billing-software-dashboard-1080.webp",
+          "jpeg": "public/images/responsive/billing-software-dashboard-1080.jpg"
+        },
+        {
+          "width": 1440,
+          "height": 900,
+          "avif": "public/images/responsive/billing-software-dashboard-1440.avif",
+          "webp": "public/images/responsive/billing-software-dashboard-1440.webp",
+          "jpeg": "public/images/responsive/billing-software-dashboard-1440.jpg"
+        },
+        {
+          "width": 1920,
+          "height": 1200,
+          "avif": "public/images/responsive/billing-software-dashboard-1920.avif",
+          "webp": "public/images/responsive/billing-software-dashboard-1920.webp",
+          "jpeg": "public/images/responsive/billing-software-dashboard-1920.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "billing-software",
+      "source": "source-assets/images/billing-software-source.webp",
+      "originalPublicSource": "public/images/billing-software-premium.webp",
+      "sourceResolution": "4096x2560",
+      "sourceType": "project-local generated/processed image",
+      "legalUse": "No external hotlink. Treat as project-local generated asset; owner visual/legal approval required before final launch.",
+      "checklistStatus": "technical pass, owner visual approval required",
+      "mobileSafeCrop": true,
+      "skippedWidths": [],
+      "outputs": [
+        {
+          "width": 480,
+          "height": 300,
+          "avif": "public/images/responsive/billing-software-480.avif",
+          "webp": "public/images/responsive/billing-software-480.webp",
+          "jpeg": "public/images/responsive/billing-software-480.jpg"
+        },
+        {
+          "width": 768,
+          "height": 480,
+          "avif": "public/images/responsive/billing-software-768.avif",
+          "webp": "public/images/responsive/billing-software-768.webp",
+          "jpeg": "public/images/responsive/billing-software-768.jpg"
+        },
+        {
+          "width": 1080,
+          "height": 675,
+          "avif": "public/images/responsive/billing-software-1080.avif",
+          "webp": "public/images/responsive/billing-software-1080.webp",
+          "jpeg": "public/images/responsive/billing-software-1080.jpg"
+        },
+        {
+          "width": 1440,
+          "height": 900,
+          "avif": "public/images/responsive/billing-software-1440.avif",
+          "webp": "public/images/responsive/billing-software-1440.webp",
+          "jpeg": "public/images/responsive/billing-software-1440.jpg"
+        },
+        {
+          "width": 1920,
+          "height": 1200,
+          "avif": "public/images/responsive/billing-software-1920.avif",
+          "webp": "public/images/responsive/billing-software-1920.webp",
+          "jpeg": "public/images/responsive/billing-software-1920.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "clinic-appointment-dashboard",
+      "source": "source-assets/images/clinic-appointment-dashboard-source.webp",
+      "originalPublicSource": "public/images/clinic-appointment-dashboard-premium.webp",
+      "sourceResolution": "4096x2560",
+      "sourceType": "project-local generated/processed image",
+      "legalUse": "No external hotlink. Treat as project-local generated asset; owner visual/legal approval required before final launch.",
+      "checklistStatus": "technical pass, owner visual approval required",
+      "mobileSafeCrop": true,
+      "skippedWidths": [],
+      "outputs": [
+        {
+          "width": 480,
+          "height": 300,
+          "avif": "public/images/responsive/clinic-appointment-dashboard-480.avif",
+          "webp": "public/images/responsive/clinic-appointment-dashboard-480.webp",
+          "jpeg": "public/images/responsive/clinic-appointment-dashboard-480.jpg"
+        },
+        {
+          "width": 768,
+          "height": 480,
+          "avif": "public/images/responsive/clinic-appointment-dashboard-768.avif",
+          "webp": "public/images/responsive/clinic-appointment-dashboard-768.webp",
+          "jpeg": "public/images/responsive/clinic-appointment-dashboard-768.jpg"
+        },
+        {
+          "width": 1080,
+          "height": 675,
+          "avif": "public/images/responsive/clinic-appointment-dashboard-1080.avif",
+          "webp": "public/images/responsive/clinic-appointment-dashboard-1080.webp",
+          "jpeg": "public/images/responsive/clinic-appointment-dashboard-1080.jpg"
+        },
+        {
+          "width": 1440,
+          "height": 900,
+          "avif": "public/images/responsive/clinic-appointment-dashboard-1440.avif",
+          "webp": "public/images/responsive/clinic-appointment-dashboard-1440.webp",
+          "jpeg": "public/images/responsive/clinic-appointment-dashboard-1440.jpg"
+        },
+        {
+          "width": 1920,
+          "height": 1200,
+          "avif": "public/images/responsive/clinic-appointment-dashboard-1920.avif",
+          "webp": "public/images/responsive/clinic-appointment-dashboard-1920.webp",
+          "jpeg": "public/images/responsive/clinic-appointment-dashboard-1920.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "clinic-industry",
+      "source": "source-assets/images/clinic-industry-source.webp",
+      "originalPublicSource": "public/images/clinic-industry-premium.webp",
+      "sourceResolution": "4096x2560",
+      "sourceType": "project-local generated/processed image",
+      "legalUse": "No external hotlink. Treat as project-local generated asset; owner visual/legal approval required before final launch.",
+      "checklistStatus": "technical pass, owner visual approval required",
+      "mobileSafeCrop": true,
+      "skippedWidths": [],
+      "outputs": [
+        {
+          "width": 480,
+          "height": 300,
+          "avif": "public/images/responsive/clinic-industry-480.avif",
+          "webp": "public/images/responsive/clinic-industry-480.webp",
+          "jpeg": "public/images/responsive/clinic-industry-480.jpg"
+        },
+        {
+          "width": 768,
+          "height": 480,
+          "avif": "public/images/responsive/clinic-industry-768.avif",
+          "webp": "public/images/responsive/clinic-industry-768.webp",
+          "jpeg": "public/images/responsive/clinic-industry-768.jpg"
+        },
+        {
+          "width": 1080,
+          "height": 675,
+          "avif": "public/images/responsive/clinic-industry-1080.avif",
+          "webp": "public/images/responsive/clinic-industry-1080.webp",
+          "jpeg": "public/images/responsive/clinic-industry-1080.jpg"
+        },
+        {
+          "width": 1440,
+          "height": 900,
+          "avif": "public/images/responsive/clinic-industry-1440.avif",
+          "webp": "public/images/responsive/clinic-industry-1440.webp",
+          "jpeg": "public/images/responsive/clinic-industry-1440.jpg"
+        },
+        {
+          "width": 1920,
+          "height": 1200,
+          "avif": "public/images/responsive/clinic-industry-1920.avif",
+          "webp": "public/images/responsive/clinic-industry-1920.webp",
+          "jpeg": "public/images/responsive/clinic-industry-1920.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "clinic-management",
+      "source": "source-assets/images/clinic-management-source.webp",
+      "originalPublicSource": "public/images/clinic-management-premium.webp",
+      "sourceResolution": "4096x2560",
+      "sourceType": "project-local generated/processed image",
+      "legalUse": "No external hotlink. Treat as project-local generated asset; owner visual/legal approval required before final launch.",
+      "checklistStatus": "technical pass, owner visual approval required",
+      "mobileSafeCrop": true,
+      "skippedWidths": [],
+      "outputs": [
+        {
+          "width": 480,
+          "height": 300,
+          "avif": "public/images/responsive/clinic-management-480.avif",
+          "webp": "public/images/responsive/clinic-management-480.webp",
+          "jpeg": "public/images/responsive/clinic-management-480.jpg"
+        },
+        {
+          "width": 768,
+          "height": 480,
+          "avif": "public/images/responsive/clinic-management-768.avif",
+          "webp": "public/images/responsive/clinic-management-768.webp",
+          "jpeg": "public/images/responsive/clinic-management-768.jpg"
+        },
+        {
+          "width": 1080,
+          "height": 675,
+          "avif": "public/images/responsive/clinic-management-1080.avif",
+          "webp": "public/images/responsive/clinic-management-1080.webp",
+          "jpeg": "public/images/responsive/clinic-management-1080.jpg"
+        },
+        {
+          "width": 1440,
+          "height": 900,
+          "avif": "public/images/responsive/clinic-management-1440.avif",
+          "webp": "public/images/responsive/clinic-management-1440.webp",
+          "jpeg": "public/images/responsive/clinic-management-1440.jpg"
+        },
+        {
+          "width": 1920,
+          "height": 1200,
+          "avif": "public/images/responsive/clinic-management-1920.avif",
+          "webp": "public/images/responsive/clinic-management-1920.webp",
+          "jpeg": "public/images/responsive/clinic-management-1920.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "cloud-solutions",
+      "source": "source-assets/images/cloud-solutions-source.webp",
+      "originalPublicSource": "public/images/cloud-solutions-premium.webp",
+      "sourceResolution": "4096x2560",
+      "sourceType": "project-local generated/processed image",
+      "legalUse": "No external hotlink. Treat as project-local generated asset; owner visual/legal approval required before final launch.",
+      "checklistStatus": "technical pass, owner visual approval required",
+      "mobileSafeCrop": true,
+      "skippedWidths": [],
+      "outputs": [
+        {
+          "width": 480,
+          "height": 300,
+          "avif": "public/images/responsive/cloud-solutions-480.avif",
+          "webp": "public/images/responsive/cloud-solutions-480.webp",
+          "jpeg": "public/images/responsive/cloud-solutions-480.jpg"
+        },
+        {
+          "width": 768,
+          "height": 480,
+          "avif": "public/images/responsive/cloud-solutions-768.avif",
+          "webp": "public/images/responsive/cloud-solutions-768.webp",
+          "jpeg": "public/images/responsive/cloud-solutions-768.jpg"
+        },
+        {
+          "width": 1080,
+          "height": 675,
+          "avif": "public/images/responsive/cloud-solutions-1080.avif",
+          "webp": "public/images/responsive/cloud-solutions-1080.webp",
+          "jpeg": "public/images/responsive/cloud-solutions-1080.jpg"
+        },
+        {
+          "width": 1440,
+          "height": 900,
+          "avif": "public/images/responsive/cloud-solutions-1440.avif",
+          "webp": "public/images/responsive/cloud-solutions-1440.webp",
+          "jpeg": "public/images/responsive/cloud-solutions-1440.jpg"
+        },
+        {
+          "width": 1920,
+          "height": 1200,
+          "avif": "public/images/responsive/cloud-solutions-1920.avif",
+          "webp": "public/images/responsive/cloud-solutions-1920.webp",
+          "jpeg": "public/images/responsive/cloud-solutions-1920.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "college-campus-dashboard",
+      "source": "source-assets/images/college-campus-dashboard-source.webp",
+      "originalPublicSource": "public/images/college-campus-dashboard-premium.webp",
+      "sourceResolution": "4096x2560",
+      "sourceType": "project-local generated/processed image",
+      "legalUse": "No external hotlink. Treat as project-local generated asset; owner visual/legal approval required before final launch.",
+      "checklistStatus": "technical pass, owner visual approval required",
+      "mobileSafeCrop": true,
+      "skippedWidths": [],
+      "outputs": [
+        {
+          "width": 480,
+          "height": 300,
+          "avif": "public/images/responsive/college-campus-dashboard-480.avif",
+          "webp": "public/images/responsive/college-campus-dashboard-480.webp",
+          "jpeg": "public/images/responsive/college-campus-dashboard-480.jpg"
+        },
+        {
+          "width": 768,
+          "height": 480,
+          "avif": "public/images/responsive/college-campus-dashboard-768.avif",
+          "webp": "public/images/responsive/college-campus-dashboard-768.webp",
+          "jpeg": "public/images/responsive/college-campus-dashboard-768.jpg"
+        },
+        {
+          "width": 1080,
+          "height": 675,
+          "avif": "public/images/responsive/college-campus-dashboard-1080.avif",
+          "webp": "public/images/responsive/college-campus-dashboard-1080.webp",
+          "jpeg": "public/images/responsive/college-campus-dashboard-1080.jpg"
+        },
+        {
+          "width": 1440,
+          "height": 900,
+          "avif": "public/images/responsive/college-campus-dashboard-1440.avif",
+          "webp": "public/images/responsive/college-campus-dashboard-1440.webp",
+          "jpeg": "public/images/responsive/college-campus-dashboard-1440.jpg"
+        },
+        {
+          "width": 1920,
+          "height": 1200,
+          "avif": "public/images/responsive/college-campus-dashboard-1920.avif",
+          "webp": "public/images/responsive/college-campus-dashboard-1920.webp",
+          "jpeg": "public/images/responsive/college-campus-dashboard-1920.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "college-erp",
+      "source": "source-assets/images/college-erp-source.webp",
+      "originalPublicSource": "public/images/college-erp-premium.webp",
+      "sourceResolution": "4096x2560",
+      "sourceType": "project-local generated/processed image",
+      "legalUse": "No external hotlink. Treat as project-local generated asset; owner visual/legal approval required before final launch.",
+      "checklistStatus": "technical pass, owner visual approval required",
+      "mobileSafeCrop": true,
+      "skippedWidths": [],
+      "outputs": [
+        {
+          "width": 480,
+          "height": 300,
+          "avif": "public/images/responsive/college-erp-480.avif",
+          "webp": "public/images/responsive/college-erp-480.webp",
+          "jpeg": "public/images/responsive/college-erp-480.jpg"
+        },
+        {
+          "width": 768,
+          "height": 480,
+          "avif": "public/images/responsive/college-erp-768.avif",
+          "webp": "public/images/responsive/college-erp-768.webp",
+          "jpeg": "public/images/responsive/college-erp-768.jpg"
+        },
+        {
+          "width": 1080,
+          "height": 675,
+          "avif": "public/images/responsive/college-erp-1080.avif",
+          "webp": "public/images/responsive/college-erp-1080.webp",
+          "jpeg": "public/images/responsive/college-erp-1080.jpg"
+        },
+        {
+          "width": 1440,
+          "height": 900,
+          "avif": "public/images/responsive/college-erp-1440.avif",
+          "webp": "public/images/responsive/college-erp-1440.webp",
+          "jpeg": "public/images/responsive/college-erp-1440.jpg"
+        },
+        {
+          "width": 1920,
+          "height": 1200,
+          "avif": "public/images/responsive/college-erp-1920.avif",
+          "webp": "public/images/responsive/college-erp-1920.webp",
+          "jpeg": "public/images/responsive/college-erp-1920.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "college-industry",
+      "source": "source-assets/images/college-industry-source.webp",
+      "originalPublicSource": "public/images/college-industry-premium.webp",
+      "sourceResolution": "4096x2560",
+      "sourceType": "project-local generated/processed image",
+      "legalUse": "No external hotlink. Treat as project-local generated asset; owner visual/legal approval required before final launch.",
+      "checklistStatus": "technical pass, owner visual approval required",
+      "mobileSafeCrop": true,
+      "skippedWidths": [],
+      "outputs": [
+        {
+          "width": 480,
+          "height": 300,
+          "avif": "public/images/responsive/college-industry-480.avif",
+          "webp": "public/images/responsive/college-industry-480.webp",
+          "jpeg": "public/images/responsive/college-industry-480.jpg"
+        },
+        {
+          "width": 768,
+          "height": 480,
+          "avif": "public/images/responsive/college-industry-768.avif",
+          "webp": "public/images/responsive/college-industry-768.webp",
+          "jpeg": "public/images/responsive/college-industry-768.jpg"
+        },
+        {
+          "width": 1080,
+          "height": 675,
+          "avif": "public/images/responsive/college-industry-1080.avif",
+          "webp": "public/images/responsive/college-industry-1080.webp",
+          "jpeg": "public/images/responsive/college-industry-1080.jpg"
+        },
+        {
+          "width": 1440,
+          "height": 900,
+          "avif": "public/images/responsive/college-industry-1440.avif",
+          "webp": "public/images/responsive/college-industry-1440.webp",
+          "jpeg": "public/images/responsive/college-industry-1440.jpg"
+        },
+        {
+          "width": 1920,
+          "height": 1200,
+          "avif": "public/images/responsive/college-industry-1920.avif",
+          "webp": "public/images/responsive/college-industry-1920.webp",
+          "jpeg": "public/images/responsive/college-industry-1920.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "crm-dashboard",
+      "source": "source-assets/images/crm-dashboard-source.webp",
+      "originalPublicSource": "public/images/crm-dashboard-premium.webp",
+      "sourceResolution": "4096x2560",
+      "sourceType": "project-local generated/processed image",
+      "legalUse": "No external hotlink. Treat as project-local generated asset; owner visual/legal approval required before final launch.",
+      "checklistStatus": "technical pass, owner visual approval required",
+      "mobileSafeCrop": true,
+      "skippedWidths": [],
+      "outputs": [
+        {
+          "width": 480,
+          "height": 300,
+          "avif": "public/images/responsive/crm-dashboard-480.avif",
+          "webp": "public/images/responsive/crm-dashboard-480.webp",
+          "jpeg": "public/images/responsive/crm-dashboard-480.jpg"
+        },
+        {
+          "width": 768,
+          "height": 480,
+          "avif": "public/images/responsive/crm-dashboard-768.avif",
+          "webp": "public/images/responsive/crm-dashboard-768.webp",
+          "jpeg": "public/images/responsive/crm-dashboard-768.jpg"
+        },
+        {
+          "width": 1080,
+          "height": 675,
+          "avif": "public/images/responsive/crm-dashboard-1080.avif",
+          "webp": "public/images/responsive/crm-dashboard-1080.webp",
+          "jpeg": "public/images/responsive/crm-dashboard-1080.jpg"
+        },
+        {
+          "width": 1440,
+          "height": 900,
+          "avif": "public/images/responsive/crm-dashboard-1440.avif",
+          "webp": "public/images/responsive/crm-dashboard-1440.webp",
+          "jpeg": "public/images/responsive/crm-dashboard-1440.jpg"
+        },
+        {
+          "width": 1920,
+          "height": 1200,
+          "avif": "public/images/responsive/crm-dashboard-1920.avif",
+          "webp": "public/images/responsive/crm-dashboard-1920.webp",
+          "jpeg": "public/images/responsive/crm-dashboard-1920.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "crm-development",
+      "source": "source-assets/images/crm-development-source.webp",
+      "originalPublicSource": "public/images/crm-development-premium.webp",
+      "sourceResolution": "4096x2560",
+      "sourceType": "project-local generated/processed image",
+      "legalUse": "No external hotlink. Treat as project-local generated asset; owner visual/legal approval required before final launch.",
+      "checklistStatus": "technical pass, owner visual approval required",
+      "mobileSafeCrop": true,
+      "skippedWidths": [],
+      "outputs": [
+        {
+          "width": 480,
+          "height": 300,
+          "avif": "public/images/responsive/crm-development-480.avif",
+          "webp": "public/images/responsive/crm-development-480.webp",
+          "jpeg": "public/images/responsive/crm-development-480.jpg"
+        },
+        {
+          "width": 768,
+          "height": 480,
+          "avif": "public/images/responsive/crm-development-768.avif",
+          "webp": "public/images/responsive/crm-development-768.webp",
+          "jpeg": "public/images/responsive/crm-development-768.jpg"
+        },
+        {
+          "width": 1080,
+          "height": 675,
+          "avif": "public/images/responsive/crm-development-1080.avif",
+          "webp": "public/images/responsive/crm-development-1080.webp",
+          "jpeg": "public/images/responsive/crm-development-1080.jpg"
+        },
+        {
+          "width": 1440,
+          "height": 900,
+          "avif": "public/images/responsive/crm-development-1440.avif",
+          "webp": "public/images/responsive/crm-development-1440.webp",
+          "jpeg": "public/images/responsive/crm-development-1440.jpg"
+        },
+        {
+          "width": 1920,
+          "height": 1200,
+          "avif": "public/images/responsive/crm-development-1920.avif",
+          "webp": "public/images/responsive/crm-development-1920.webp",
+          "jpeg": "public/images/responsive/crm-development-1920.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "custom-erp-software",
+      "source": "source-assets/images/custom-erp-software-source.webp",
+      "originalPublicSource": "public/images/custom-erp-software-premium.webp",
+      "sourceResolution": "4096x2560",
+      "sourceType": "project-local generated/processed image",
+      "legalUse": "No external hotlink. Treat as project-local generated asset; owner visual/legal approval required before final launch.",
+      "checklistStatus": "technical pass, owner visual approval required",
+      "mobileSafeCrop": true,
+      "skippedWidths": [],
+      "outputs": [
+        {
+          "width": 480,
+          "height": 300,
+          "avif": "public/images/responsive/custom-erp-software-480.avif",
+          "webp": "public/images/responsive/custom-erp-software-480.webp",
+          "jpeg": "public/images/responsive/custom-erp-software-480.jpg"
+        },
+        {
+          "width": 768,
+          "height": 480,
+          "avif": "public/images/responsive/custom-erp-software-768.avif",
+          "webp": "public/images/responsive/custom-erp-software-768.webp",
+          "jpeg": "public/images/responsive/custom-erp-software-768.jpg"
+        },
+        {
+          "width": 1080,
+          "height": 675,
+          "avif": "public/images/responsive/custom-erp-software-1080.avif",
+          "webp": "public/images/responsive/custom-erp-software-1080.webp",
+          "jpeg": "public/images/responsive/custom-erp-software-1080.jpg"
+        },
+        {
+          "width": 1440,
+          "height": 900,
+          "avif": "public/images/responsive/custom-erp-software-1440.avif",
+          "webp": "public/images/responsive/custom-erp-software-1440.webp",
+          "jpeg": "public/images/responsive/custom-erp-software-1440.jpg"
+        },
+        {
+          "width": 1920,
+          "height": 1200,
+          "avif": "public/images/responsive/custom-erp-software-1920.avif",
+          "webp": "public/images/responsive/custom-erp-software-1920.webp",
+          "jpeg": "public/images/responsive/custom-erp-software-1920.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "custom-software-development",
+      "source": "source-assets/images/custom-software-development-source.webp",
+      "originalPublicSource": "public/images/custom-software-development-premium.webp",
+      "sourceResolution": "4096x2560",
+      "sourceType": "project-local generated/processed image",
+      "legalUse": "No external hotlink. Treat as project-local generated asset; owner visual/legal approval required before final launch.",
+      "checklistStatus": "technical pass, owner visual approval required",
+      "mobileSafeCrop": true,
+      "skippedWidths": [],
+      "outputs": [
+        {
+          "width": 480,
+          "height": 300,
+          "avif": "public/images/responsive/custom-software-development-480.avif",
+          "webp": "public/images/responsive/custom-software-development-480.webp",
+          "jpeg": "public/images/responsive/custom-software-development-480.jpg"
+        },
+        {
+          "width": 768,
+          "height": 480,
+          "avif": "public/images/responsive/custom-software-development-768.avif",
+          "webp": "public/images/responsive/custom-software-development-768.webp",
+          "jpeg": "public/images/responsive/custom-software-development-768.jpg"
+        },
+        {
+          "width": 1080,
+          "height": 675,
+          "avif": "public/images/responsive/custom-software-development-1080.avif",
+          "webp": "public/images/responsive/custom-software-development-1080.webp",
+          "jpeg": "public/images/responsive/custom-software-development-1080.jpg"
+        },
+        {
+          "width": 1440,
+          "height": 900,
+          "avif": "public/images/responsive/custom-software-development-1440.avif",
+          "webp": "public/images/responsive/custom-software-development-1440.webp",
+          "jpeg": "public/images/responsive/custom-software-development-1440.jpg"
+        },
+        {
+          "width": 1920,
+          "height": 1200,
+          "avif": "public/images/responsive/custom-software-development-1920.avif",
+          "webp": "public/images/responsive/custom-software-development-1920.webp",
+          "jpeg": "public/images/responsive/custom-software-development-1920.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "desktop-application-development",
+      "source": "source-assets/images/desktop-application-development-source.webp",
+      "originalPublicSource": "public/images/desktop-application-development-premium.webp",
+      "sourceResolution": "4096x2560",
+      "sourceType": "project-local generated/processed image",
+      "legalUse": "No external hotlink. Treat as project-local generated asset; owner visual/legal approval required before final launch.",
+      "checklistStatus": "technical pass, owner visual approval required",
+      "mobileSafeCrop": true,
+      "skippedWidths": [],
+      "outputs": [
+        {
+          "width": 480,
+          "height": 300,
+          "avif": "public/images/responsive/desktop-application-development-480.avif",
+          "webp": "public/images/responsive/desktop-application-development-480.webp",
+          "jpeg": "public/images/responsive/desktop-application-development-480.jpg"
+        },
+        {
+          "width": 768,
+          "height": 480,
+          "avif": "public/images/responsive/desktop-application-development-768.avif",
+          "webp": "public/images/responsive/desktop-application-development-768.webp",
+          "jpeg": "public/images/responsive/desktop-application-development-768.jpg"
+        },
+        {
+          "width": 1080,
+          "height": 675,
+          "avif": "public/images/responsive/desktop-application-development-1080.avif",
+          "webp": "public/images/responsive/desktop-application-development-1080.webp",
+          "jpeg": "public/images/responsive/desktop-application-development-1080.jpg"
+        },
+        {
+          "width": 1440,
+          "height": 900,
+          "avif": "public/images/responsive/desktop-application-development-1440.avif",
+          "webp": "public/images/responsive/desktop-application-development-1440.webp",
+          "jpeg": "public/images/responsive/desktop-application-development-1440.jpg"
+        },
+        {
+          "width": 1920,
+          "height": 1200,
+          "avif": "public/images/responsive/desktop-application-development-1920.avif",
+          "webp": "public/images/responsive/desktop-application-development-1920.webp",
+          "jpeg": "public/images/responsive/desktop-application-development-1920.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "digital-marketing",
+      "source": "source-assets/images/digital-marketing-source.webp",
+      "originalPublicSource": "public/images/digital-marketing-premium.webp",
+      "sourceResolution": "4096x2560",
+      "sourceType": "project-local generated/processed image",
+      "legalUse": "No external hotlink. Treat as project-local generated asset; owner visual/legal approval required before final launch.",
+      "checklistStatus": "technical pass, owner visual approval required",
+      "mobileSafeCrop": true,
+      "skippedWidths": [],
+      "outputs": [
+        {
+          "width": 480,
+          "height": 300,
+          "avif": "public/images/responsive/digital-marketing-480.avif",
+          "webp": "public/images/responsive/digital-marketing-480.webp",
+          "jpeg": "public/images/responsive/digital-marketing-480.jpg"
+        },
+        {
+          "width": 768,
+          "height": 480,
+          "avif": "public/images/responsive/digital-marketing-768.avif",
+          "webp": "public/images/responsive/digital-marketing-768.webp",
+          "jpeg": "public/images/responsive/digital-marketing-768.jpg"
+        },
+        {
+          "width": 1080,
+          "height": 675,
+          "avif": "public/images/responsive/digital-marketing-1080.avif",
+          "webp": "public/images/responsive/digital-marketing-1080.webp",
+          "jpeg": "public/images/responsive/digital-marketing-1080.jpg"
+        },
+        {
+          "width": 1440,
+          "height": 900,
+          "avif": "public/images/responsive/digital-marketing-1440.avif",
+          "webp": "public/images/responsive/digital-marketing-1440.webp",
+          "jpeg": "public/images/responsive/digital-marketing-1440.jpg"
+        },
+        {
+          "width": 1920,
+          "height": 1200,
+          "avif": "public/images/responsive/digital-marketing-1920.avif",
+          "webp": "public/images/responsive/digital-marketing-1920.webp",
+          "jpeg": "public/images/responsive/digital-marketing-1920.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "ecommerce-development",
+      "source": "source-assets/images/ecommerce-development-source.webp",
+      "originalPublicSource": "public/images/ecommerce-development-premium.webp",
+      "sourceResolution": "4096x2560",
+      "sourceType": "project-local generated/processed image",
+      "legalUse": "No external hotlink. Treat as project-local generated asset; owner visual/legal approval required before final launch.",
+      "checklistStatus": "technical pass, owner visual approval required",
+      "mobileSafeCrop": true,
+      "skippedWidths": [],
+      "outputs": [
+        {
+          "width": 480,
+          "height": 300,
+          "avif": "public/images/responsive/ecommerce-development-480.avif",
+          "webp": "public/images/responsive/ecommerce-development-480.webp",
+          "jpeg": "public/images/responsive/ecommerce-development-480.jpg"
+        },
+        {
+          "width": 768,
+          "height": 480,
+          "avif": "public/images/responsive/ecommerce-development-768.avif",
+          "webp": "public/images/responsive/ecommerce-development-768.webp",
+          "jpeg": "public/images/responsive/ecommerce-development-768.jpg"
+        },
+        {
+          "width": 1080,
+          "height": 675,
+          "avif": "public/images/responsive/ecommerce-development-1080.avif",
+          "webp": "public/images/responsive/ecommerce-development-1080.webp",
+          "jpeg": "public/images/responsive/ecommerce-development-1080.jpg"
+        },
+        {
+          "width": 1440,
+          "height": 900,
+          "avif": "public/images/responsive/ecommerce-development-1440.avif",
+          "webp": "public/images/responsive/ecommerce-development-1440.webp",
+          "jpeg": "public/images/responsive/ecommerce-development-1440.jpg"
+        },
+        {
+          "width": 1920,
+          "height": 1200,
+          "avif": "public/images/responsive/ecommerce-development-1920.avif",
+          "webp": "public/images/responsive/ecommerce-development-1920.webp",
+          "jpeg": "public/images/responsive/ecommerce-development-1920.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "enterprise-industry",
+      "source": "source-assets/images/enterprise-industry-source.webp",
+      "originalPublicSource": "public/images/enterprise-industry-premium.webp",
+      "sourceResolution": "4096x2560",
+      "sourceType": "project-local generated/processed image",
+      "legalUse": "No external hotlink. Treat as project-local generated asset; owner visual/legal approval required before final launch.",
+      "checklistStatus": "technical pass, owner visual approval required",
+      "mobileSafeCrop": true,
+      "skippedWidths": [],
+      "outputs": [
+        {
+          "width": 480,
+          "height": 300,
+          "avif": "public/images/responsive/enterprise-industry-480.avif",
+          "webp": "public/images/responsive/enterprise-industry-480.webp",
+          "jpeg": "public/images/responsive/enterprise-industry-480.jpg"
+        },
+        {
+          "width": 768,
+          "height": 480,
+          "avif": "public/images/responsive/enterprise-industry-768.avif",
+          "webp": "public/images/responsive/enterprise-industry-768.webp",
+          "jpeg": "public/images/responsive/enterprise-industry-768.jpg"
+        },
+        {
+          "width": 1080,
+          "height": 675,
+          "avif": "public/images/responsive/enterprise-industry-1080.avif",
+          "webp": "public/images/responsive/enterprise-industry-1080.webp",
+          "jpeg": "public/images/responsive/enterprise-industry-1080.jpg"
+        },
+        {
+          "width": 1440,
+          "height": 900,
+          "avif": "public/images/responsive/enterprise-industry-1440.avif",
+          "webp": "public/images/responsive/enterprise-industry-1440.webp",
+          "jpeg": "public/images/responsive/enterprise-industry-1440.jpg"
+        },
+        {
+          "width": 1920,
+          "height": 1200,
+          "avif": "public/images/responsive/enterprise-industry-1920.avif",
+          "webp": "public/images/responsive/enterprise-industry-1920.webp",
+          "jpeg": "public/images/responsive/enterprise-industry-1920.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "erp-development",
+      "source": "source-assets/images/erp-development-source.webp",
+      "originalPublicSource": "public/images/erp-development-premium.webp",
+      "sourceResolution": "4096x2560",
+      "sourceType": "project-local generated/processed image",
+      "legalUse": "No external hotlink. Treat as project-local generated asset; owner visual/legal approval required before final launch.",
+      "checklistStatus": "technical pass, owner visual approval required",
+      "mobileSafeCrop": true,
+      "skippedWidths": [],
+      "outputs": [
+        {
+          "width": 480,
+          "height": 300,
+          "avif": "public/images/responsive/erp-development-480.avif",
+          "webp": "public/images/responsive/erp-development-480.webp",
+          "jpeg": "public/images/responsive/erp-development-480.jpg"
+        },
+        {
+          "width": 768,
+          "height": 480,
+          "avif": "public/images/responsive/erp-development-768.avif",
+          "webp": "public/images/responsive/erp-development-768.webp",
+          "jpeg": "public/images/responsive/erp-development-768.jpg"
+        },
+        {
+          "width": 1080,
+          "height": 675,
+          "avif": "public/images/responsive/erp-development-1080.avif",
+          "webp": "public/images/responsive/erp-development-1080.webp",
+          "jpeg": "public/images/responsive/erp-development-1080.jpg"
+        },
+        {
+          "width": 1440,
+          "height": 900,
+          "avif": "public/images/responsive/erp-development-1440.avif",
+          "webp": "public/images/responsive/erp-development-1440.webp",
+          "jpeg": "public/images/responsive/erp-development-1440.jpg"
+        },
+        {
+          "width": 1920,
+          "height": 1200,
+          "avif": "public/images/responsive/erp-development-1920.avif",
+          "webp": "public/images/responsive/erp-development-1920.webp",
+          "jpeg": "public/images/responsive/erp-development-1920.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "hospital-industry",
+      "source": "source-assets/images/hospital-industry-source.webp",
+      "originalPublicSource": "public/images/hospital-industry-premium.webp",
+      "sourceResolution": "4096x2560",
+      "sourceType": "project-local generated/processed image",
+      "legalUse": "No external hotlink. Treat as project-local generated asset; owner visual/legal approval required before final launch.",
+      "checklistStatus": "technical pass, owner visual approval required",
+      "mobileSafeCrop": true,
+      "skippedWidths": [],
+      "outputs": [
+        {
+          "width": 480,
+          "height": 300,
+          "avif": "public/images/responsive/hospital-industry-480.avif",
+          "webp": "public/images/responsive/hospital-industry-480.webp",
+          "jpeg": "public/images/responsive/hospital-industry-480.jpg"
+        },
+        {
+          "width": 768,
+          "height": 480,
+          "avif": "public/images/responsive/hospital-industry-768.avif",
+          "webp": "public/images/responsive/hospital-industry-768.webp",
+          "jpeg": "public/images/responsive/hospital-industry-768.jpg"
+        },
+        {
+          "width": 1080,
+          "height": 675,
+          "avif": "public/images/responsive/hospital-industry-1080.avif",
+          "webp": "public/images/responsive/hospital-industry-1080.webp",
+          "jpeg": "public/images/responsive/hospital-industry-1080.jpg"
+        },
+        {
+          "width": 1440,
+          "height": 900,
+          "avif": "public/images/responsive/hospital-industry-1440.avif",
+          "webp": "public/images/responsive/hospital-industry-1440.webp",
+          "jpeg": "public/images/responsive/hospital-industry-1440.jpg"
+        },
+        {
+          "width": 1920,
+          "height": 1200,
+          "avif": "public/images/responsive/hospital-industry-1920.avif",
+          "webp": "public/images/responsive/hospital-industry-1920.webp",
+          "jpeg": "public/images/responsive/hospital-industry-1920.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "hospital-management",
+      "source": "source-assets/images/hospital-management-source.webp",
+      "originalPublicSource": "public/images/hospital-management-premium.webp",
+      "sourceResolution": "4096x2560",
+      "sourceType": "project-local generated/processed image",
+      "legalUse": "No external hotlink. Treat as project-local generated asset; owner visual/legal approval required before final launch.",
+      "checklistStatus": "technical pass, owner visual approval required",
+      "mobileSafeCrop": true,
+      "skippedWidths": [],
+      "outputs": [
+        {
+          "width": 480,
+          "height": 300,
+          "avif": "public/images/responsive/hospital-management-480.avif",
+          "webp": "public/images/responsive/hospital-management-480.webp",
+          "jpeg": "public/images/responsive/hospital-management-480.jpg"
+        },
+        {
+          "width": 768,
+          "height": 480,
+          "avif": "public/images/responsive/hospital-management-768.avif",
+          "webp": "public/images/responsive/hospital-management-768.webp",
+          "jpeg": "public/images/responsive/hospital-management-768.jpg"
+        },
+        {
+          "width": 1080,
+          "height": 675,
+          "avif": "public/images/responsive/hospital-management-1080.avif",
+          "webp": "public/images/responsive/hospital-management-1080.webp",
+          "jpeg": "public/images/responsive/hospital-management-1080.jpg"
+        },
+        {
+          "width": 1440,
+          "height": 900,
+          "avif": "public/images/responsive/hospital-management-1440.avif",
+          "webp": "public/images/responsive/hospital-management-1440.webp",
+          "jpeg": "public/images/responsive/hospital-management-1440.jpg"
+        },
+        {
+          "width": 1920,
+          "height": 1200,
+          "avif": "public/images/responsive/hospital-management-1920.avif",
+          "webp": "public/images/responsive/hospital-management-1920.webp",
+          "jpeg": "public/images/responsive/hospital-management-1920.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "hospital-operations-dashboard",
+      "source": "source-assets/images/hospital-operations-dashboard-source.webp",
+      "originalPublicSource": "public/images/hospital-operations-dashboard-premium.webp",
+      "sourceResolution": "4096x2560",
+      "sourceType": "project-local generated/processed image",
+      "legalUse": "No external hotlink. Treat as project-local generated asset; owner visual/legal approval required before final launch.",
+      "checklistStatus": "technical pass, owner visual approval required",
+      "mobileSafeCrop": true,
+      "skippedWidths": [],
+      "outputs": [
+        {
+          "width": 480,
+          "height": 300,
+          "avif": "public/images/responsive/hospital-operations-dashboard-480.avif",
+          "webp": "public/images/responsive/hospital-operations-dashboard-480.webp",
+          "jpeg": "public/images/responsive/hospital-operations-dashboard-480.jpg"
+        },
+        {
+          "width": 768,
+          "height": 480,
+          "avif": "public/images/responsive/hospital-operations-dashboard-768.avif",
+          "webp": "public/images/responsive/hospital-operations-dashboard-768.webp",
+          "jpeg": "public/images/responsive/hospital-operations-dashboard-768.jpg"
+        },
+        {
+          "width": 1080,
+          "height": 675,
+          "avif": "public/images/responsive/hospital-operations-dashboard-1080.avif",
+          "webp": "public/images/responsive/hospital-operations-dashboard-1080.webp",
+          "jpeg": "public/images/responsive/hospital-operations-dashboard-1080.jpg"
+        },
+        {
+          "width": 1440,
+          "height": 900,
+          "avif": "public/images/responsive/hospital-operations-dashboard-1440.avif",
+          "webp": "public/images/responsive/hospital-operations-dashboard-1440.webp",
+          "jpeg": "public/images/responsive/hospital-operations-dashboard-1440.jpg"
+        },
+        {
+          "width": 1920,
+          "height": 1200,
+          "avif": "public/images/responsive/hospital-operations-dashboard-1920.avif",
+          "webp": "public/images/responsive/hospital-operations-dashboard-1920.webp",
+          "jpeg": "public/images/responsive/hospital-operations-dashboard-1920.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "hotel-industry",
+      "source": "source-assets/images/hotel-industry-source.webp",
+      "originalPublicSource": "public/images/hotel-industry-premium.webp",
+      "sourceResolution": "4096x2560",
+      "sourceType": "project-local generated/processed image",
+      "legalUse": "No external hotlink. Treat as project-local generated asset; owner visual/legal approval required before final launch.",
+      "checklistStatus": "technical pass, owner visual approval required",
+      "mobileSafeCrop": true,
+      "skippedWidths": [],
+      "outputs": [
+        {
+          "width": 480,
+          "height": 300,
+          "avif": "public/images/responsive/hotel-industry-480.avif",
+          "webp": "public/images/responsive/hotel-industry-480.webp",
+          "jpeg": "public/images/responsive/hotel-industry-480.jpg"
+        },
+        {
+          "width": 768,
+          "height": 480,
+          "avif": "public/images/responsive/hotel-industry-768.avif",
+          "webp": "public/images/responsive/hotel-industry-768.webp",
+          "jpeg": "public/images/responsive/hotel-industry-768.jpg"
+        },
+        {
+          "width": 1080,
+          "height": 675,
+          "avif": "public/images/responsive/hotel-industry-1080.avif",
+          "webp": "public/images/responsive/hotel-industry-1080.webp",
+          "jpeg": "public/images/responsive/hotel-industry-1080.jpg"
+        },
+        {
+          "width": 1440,
+          "height": 900,
+          "avif": "public/images/responsive/hotel-industry-1440.avif",
+          "webp": "public/images/responsive/hotel-industry-1440.webp",
+          "jpeg": "public/images/responsive/hotel-industry-1440.jpg"
+        },
+        {
+          "width": 1920,
+          "height": 1200,
+          "avif": "public/images/responsive/hotel-industry-1920.avif",
+          "webp": "public/images/responsive/hotel-industry-1920.webp",
+          "jpeg": "public/images/responsive/hotel-industry-1920.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "hotel-management-software",
+      "source": "source-assets/images/hotel-management-software-source.webp",
+      "originalPublicSource": "public/images/hotel-management-software-premium.webp",
+      "sourceResolution": "4096x2560",
+      "sourceType": "project-local generated/processed image",
+      "legalUse": "No external hotlink. Treat as project-local generated asset; owner visual/legal approval required before final launch.",
+      "checklistStatus": "technical pass, owner visual approval required",
+      "mobileSafeCrop": true,
+      "skippedWidths": [],
+      "outputs": [
+        {
+          "width": 480,
+          "height": 300,
+          "avif": "public/images/responsive/hotel-management-software-480.avif",
+          "webp": "public/images/responsive/hotel-management-software-480.webp",
+          "jpeg": "public/images/responsive/hotel-management-software-480.jpg"
+        },
+        {
+          "width": 768,
+          "height": 480,
+          "avif": "public/images/responsive/hotel-management-software-768.avif",
+          "webp": "public/images/responsive/hotel-management-software-768.webp",
+          "jpeg": "public/images/responsive/hotel-management-software-768.jpg"
+        },
+        {
+          "width": 1080,
+          "height": 675,
+          "avif": "public/images/responsive/hotel-management-software-1080.avif",
+          "webp": "public/images/responsive/hotel-management-software-1080.webp",
+          "jpeg": "public/images/responsive/hotel-management-software-1080.jpg"
+        },
+        {
+          "width": 1440,
+          "height": 900,
+          "avif": "public/images/responsive/hotel-management-software-1440.avif",
+          "webp": "public/images/responsive/hotel-management-software-1440.webp",
+          "jpeg": "public/images/responsive/hotel-management-software-1440.jpg"
+        },
+        {
+          "width": 1920,
+          "height": 1200,
+          "avif": "public/images/responsive/hotel-management-software-1920.avif",
+          "webp": "public/images/responsive/hotel-management-software-1920.webp",
+          "jpeg": "public/images/responsive/hotel-management-software-1920.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "hrms-employee-dashboard",
+      "source": "source-assets/images/hrms-employee-dashboard-source.webp",
+      "originalPublicSource": "public/images/hrms-employee-dashboard-premium.webp",
+      "sourceResolution": "4096x2560",
+      "sourceType": "project-local generated/processed image",
+      "legalUse": "No external hotlink. Treat as project-local generated asset; owner visual/legal approval required before final launch.",
+      "checklistStatus": "technical pass, owner visual approval required",
+      "mobileSafeCrop": true,
+      "skippedWidths": [],
+      "outputs": [
+        {
+          "width": 480,
+          "height": 300,
+          "avif": "public/images/responsive/hrms-employee-dashboard-480.avif",
+          "webp": "public/images/responsive/hrms-employee-dashboard-480.webp",
+          "jpeg": "public/images/responsive/hrms-employee-dashboard-480.jpg"
+        },
+        {
+          "width": 768,
+          "height": 480,
+          "avif": "public/images/responsive/hrms-employee-dashboard-768.avif",
+          "webp": "public/images/responsive/hrms-employee-dashboard-768.webp",
+          "jpeg": "public/images/responsive/hrms-employee-dashboard-768.jpg"
+        },
+        {
+          "width": 1080,
+          "height": 675,
+          "avif": "public/images/responsive/hrms-employee-dashboard-1080.avif",
+          "webp": "public/images/responsive/hrms-employee-dashboard-1080.webp",
+          "jpeg": "public/images/responsive/hrms-employee-dashboard-1080.jpg"
+        },
+        {
+          "width": 1440,
+          "height": 900,
+          "avif": "public/images/responsive/hrms-employee-dashboard-1440.avif",
+          "webp": "public/images/responsive/hrms-employee-dashboard-1440.webp",
+          "jpeg": "public/images/responsive/hrms-employee-dashboard-1440.jpg"
+        },
+        {
+          "width": 1920,
+          "height": 1200,
+          "avif": "public/images/responsive/hrms-employee-dashboard-1920.avif",
+          "webp": "public/images/responsive/hrms-employee-dashboard-1920.webp",
+          "jpeg": "public/images/responsive/hrms-employee-dashboard-1920.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "hrms-software",
+      "source": "source-assets/images/hrms-software-source.webp",
+      "originalPublicSource": "public/images/hrms-software-premium.webp",
+      "sourceResolution": "4096x2560",
+      "sourceType": "project-local generated/processed image",
+      "legalUse": "No external hotlink. Treat as project-local generated asset; owner visual/legal approval required before final launch.",
+      "checklistStatus": "technical pass, owner visual approval required",
+      "mobileSafeCrop": true,
+      "skippedWidths": [],
+      "outputs": [
+        {
+          "width": 480,
+          "height": 300,
+          "avif": "public/images/responsive/hrms-software-480.avif",
+          "webp": "public/images/responsive/hrms-software-480.webp",
+          "jpeg": "public/images/responsive/hrms-software-480.jpg"
+        },
+        {
+          "width": 768,
+          "height": 480,
+          "avif": "public/images/responsive/hrms-software-768.avif",
+          "webp": "public/images/responsive/hrms-software-768.webp",
+          "jpeg": "public/images/responsive/hrms-software-768.jpg"
+        },
+        {
+          "width": 1080,
+          "height": 675,
+          "avif": "public/images/responsive/hrms-software-1080.avif",
+          "webp": "public/images/responsive/hrms-software-1080.webp",
+          "jpeg": "public/images/responsive/hrms-software-1080.jpg"
+        },
+        {
+          "width": 1440,
+          "height": 900,
+          "avif": "public/images/responsive/hrms-software-1440.avif",
+          "webp": "public/images/responsive/hrms-software-1440.webp",
+          "jpeg": "public/images/responsive/hrms-software-1440.jpg"
+        },
+        {
+          "width": 1920,
+          "height": 1200,
+          "avif": "public/images/responsive/hrms-software-1920.avif",
+          "webp": "public/images/responsive/hrms-software-1920.webp",
+          "jpeg": "public/images/responsive/hrms-software-1920.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "inventory-management",
+      "source": "source-assets/images/inventory-management-source.webp",
+      "originalPublicSource": "public/images/inventory-management-premium.webp",
+      "sourceResolution": "4096x2560",
+      "sourceType": "project-local generated/processed image",
+      "legalUse": "No external hotlink. Treat as project-local generated asset; owner visual/legal approval required before final launch.",
+      "checklistStatus": "technical pass, owner visual approval required",
+      "mobileSafeCrop": true,
+      "skippedWidths": [],
+      "outputs": [
+        {
+          "width": 480,
+          "height": 300,
+          "avif": "public/images/responsive/inventory-management-480.avif",
+          "webp": "public/images/responsive/inventory-management-480.webp",
+          "jpeg": "public/images/responsive/inventory-management-480.jpg"
+        },
+        {
+          "width": 768,
+          "height": 480,
+          "avif": "public/images/responsive/inventory-management-768.avif",
+          "webp": "public/images/responsive/inventory-management-768.webp",
+          "jpeg": "public/images/responsive/inventory-management-768.jpg"
+        },
+        {
+          "width": 1080,
+          "height": 675,
+          "avif": "public/images/responsive/inventory-management-1080.avif",
+          "webp": "public/images/responsive/inventory-management-1080.webp",
+          "jpeg": "public/images/responsive/inventory-management-1080.jpg"
+        },
+        {
+          "width": 1440,
+          "height": 900,
+          "avif": "public/images/responsive/inventory-management-1440.avif",
+          "webp": "public/images/responsive/inventory-management-1440.webp",
+          "jpeg": "public/images/responsive/inventory-management-1440.jpg"
+        },
+        {
+          "width": 1920,
+          "height": 1200,
+          "avif": "public/images/responsive/inventory-management-1920.avif",
+          "webp": "public/images/responsive/inventory-management-1920.webp",
+          "jpeg": "public/images/responsive/inventory-management-1920.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "ios-app-development",
+      "source": "source-assets/images/ios-app-development-source.webp",
+      "originalPublicSource": "public/images/ios-app-development-premium.webp",
+      "sourceResolution": "4096x2560",
+      "sourceType": "project-local generated/processed image",
+      "legalUse": "No external hotlink. Treat as project-local generated asset; owner visual/legal approval required before final launch.",
+      "checklistStatus": "technical pass, owner visual approval required",
+      "mobileSafeCrop": true,
+      "skippedWidths": [],
+      "outputs": [
+        {
+          "width": 480,
+          "height": 300,
+          "avif": "public/images/responsive/ios-app-development-480.avif",
+          "webp": "public/images/responsive/ios-app-development-480.webp",
+          "jpeg": "public/images/responsive/ios-app-development-480.jpg"
+        },
+        {
+          "width": 768,
+          "height": 480,
+          "avif": "public/images/responsive/ios-app-development-768.avif",
+          "webp": "public/images/responsive/ios-app-development-768.webp",
+          "jpeg": "public/images/responsive/ios-app-development-768.jpg"
+        },
+        {
+          "width": 1080,
+          "height": 675,
+          "avif": "public/images/responsive/ios-app-development-1080.avif",
+          "webp": "public/images/responsive/ios-app-development-1080.webp",
+          "jpeg": "public/images/responsive/ios-app-development-1080.jpg"
+        },
+        {
+          "width": 1440,
+          "height": 900,
+          "avif": "public/images/responsive/ios-app-development-1440.avif",
+          "webp": "public/images/responsive/ios-app-development-1440.webp",
+          "jpeg": "public/images/responsive/ios-app-development-1440.jpg"
+        },
+        {
+          "width": 1920,
+          "height": 1200,
+          "avif": "public/images/responsive/ios-app-development-1920.avif",
+          "webp": "public/images/responsive/ios-app-development-1920.webp",
+          "jpeg": "public/images/responsive/ios-app-development-1920.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "it-company-industry",
+      "source": "source-assets/images/it-company-industry-source.webp",
+      "originalPublicSource": "public/images/it-company-industry-premium.webp",
+      "sourceResolution": "4096x2560",
+      "sourceType": "project-local generated/processed image",
+      "legalUse": "No external hotlink. Treat as project-local generated asset; owner visual/legal approval required before final launch.",
+      "checklistStatus": "technical pass, owner visual approval required",
+      "mobileSafeCrop": true,
+      "skippedWidths": [],
+      "outputs": [
+        {
+          "width": 480,
+          "height": 300,
+          "avif": "public/images/responsive/it-company-industry-480.avif",
+          "webp": "public/images/responsive/it-company-industry-480.webp",
+          "jpeg": "public/images/responsive/it-company-industry-480.jpg"
+        },
+        {
+          "width": 768,
+          "height": 480,
+          "avif": "public/images/responsive/it-company-industry-768.avif",
+          "webp": "public/images/responsive/it-company-industry-768.webp",
+          "jpeg": "public/images/responsive/it-company-industry-768.jpg"
+        },
+        {
+          "width": 1080,
+          "height": 675,
+          "avif": "public/images/responsive/it-company-industry-1080.avif",
+          "webp": "public/images/responsive/it-company-industry-1080.webp",
+          "jpeg": "public/images/responsive/it-company-industry-1080.jpg"
+        },
+        {
+          "width": 1440,
+          "height": 900,
+          "avif": "public/images/responsive/it-company-industry-1440.avif",
+          "webp": "public/images/responsive/it-company-industry-1440.webp",
+          "jpeg": "public/images/responsive/it-company-industry-1440.jpg"
+        },
+        {
+          "width": 1920,
+          "height": 1200,
+          "avif": "public/images/responsive/it-company-industry-1920.avif",
+          "webp": "public/images/responsive/it-company-industry-1920.webp",
+          "jpeg": "public/images/responsive/it-company-industry-1920.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "logistics-industry",
+      "source": "source-assets/images/logistics-industry-source.webp",
+      "originalPublicSource": "public/images/logistics-industry-premium.webp",
+      "sourceResolution": "4096x2560",
+      "sourceType": "project-local generated/processed image",
+      "legalUse": "No external hotlink. Treat as project-local generated asset; owner visual/legal approval required before final launch.",
+      "checklistStatus": "technical pass, owner visual approval required",
+      "mobileSafeCrop": true,
+      "skippedWidths": [],
+      "outputs": [
+        {
+          "width": 480,
+          "height": 300,
+          "avif": "public/images/responsive/logistics-industry-480.avif",
+          "webp": "public/images/responsive/logistics-industry-480.webp",
+          "jpeg": "public/images/responsive/logistics-industry-480.jpg"
+        },
+        {
+          "width": 768,
+          "height": 480,
+          "avif": "public/images/responsive/logistics-industry-768.avif",
+          "webp": "public/images/responsive/logistics-industry-768.webp",
+          "jpeg": "public/images/responsive/logistics-industry-768.jpg"
+        },
+        {
+          "width": 1080,
+          "height": 675,
+          "avif": "public/images/responsive/logistics-industry-1080.avif",
+          "webp": "public/images/responsive/logistics-industry-1080.webp",
+          "jpeg": "public/images/responsive/logistics-industry-1080.jpg"
+        },
+        {
+          "width": 1440,
+          "height": 900,
+          "avif": "public/images/responsive/logistics-industry-1440.avif",
+          "webp": "public/images/responsive/logistics-industry-1440.webp",
+          "jpeg": "public/images/responsive/logistics-industry-1440.jpg"
+        },
+        {
+          "width": 1920,
+          "height": 1200,
+          "avif": "public/images/responsive/logistics-industry-1920.avif",
+          "webp": "public/images/responsive/logistics-industry-1920.webp",
+          "jpeg": "public/images/responsive/logistics-industry-1920.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "manufacturing-industry",
+      "source": "source-assets/images/manufacturing-industry-source.webp",
+      "originalPublicSource": "public/images/manufacturing-industry-premium.webp",
+      "sourceResolution": "4096x2560",
+      "sourceType": "project-local generated/processed image",
+      "legalUse": "No external hotlink. Treat as project-local generated asset; owner visual/legal approval required before final launch.",
+      "checklistStatus": "technical pass, owner visual approval required",
+      "mobileSafeCrop": true,
+      "skippedWidths": [],
+      "outputs": [
+        {
+          "width": 480,
+          "height": 300,
+          "avif": "public/images/responsive/manufacturing-industry-480.avif",
+          "webp": "public/images/responsive/manufacturing-industry-480.webp",
+          "jpeg": "public/images/responsive/manufacturing-industry-480.jpg"
+        },
+        {
+          "width": 768,
+          "height": 480,
+          "avif": "public/images/responsive/manufacturing-industry-768.avif",
+          "webp": "public/images/responsive/manufacturing-industry-768.webp",
+          "jpeg": "public/images/responsive/manufacturing-industry-768.jpg"
+        },
+        {
+          "width": 1080,
+          "height": 675,
+          "avif": "public/images/responsive/manufacturing-industry-1080.avif",
+          "webp": "public/images/responsive/manufacturing-industry-1080.webp",
+          "jpeg": "public/images/responsive/manufacturing-industry-1080.jpg"
+        },
+        {
+          "width": 1440,
+          "height": 900,
+          "avif": "public/images/responsive/manufacturing-industry-1440.avif",
+          "webp": "public/images/responsive/manufacturing-industry-1440.webp",
+          "jpeg": "public/images/responsive/manufacturing-industry-1440.jpg"
+        },
+        {
+          "width": 1920,
+          "height": 1200,
+          "avif": "public/images/responsive/manufacturing-industry-1920.avif",
+          "webp": "public/images/responsive/manufacturing-industry-1920.webp",
+          "jpeg": "public/images/responsive/manufacturing-industry-1920.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "mobile-app-development",
+      "source": "source-assets/images/mobile-app-development-source.webp",
+      "originalPublicSource": "public/images/mobile-app-development-premium.webp",
+      "sourceResolution": "4096x2560",
+      "sourceType": "project-local generated/processed image",
+      "legalUse": "No external hotlink. Treat as project-local generated asset; owner visual/legal approval required before final launch.",
+      "checklistStatus": "technical pass, owner visual approval required",
+      "mobileSafeCrop": true,
+      "skippedWidths": [],
+      "outputs": [
+        {
+          "width": 480,
+          "height": 300,
+          "avif": "public/images/responsive/mobile-app-development-480.avif",
+          "webp": "public/images/responsive/mobile-app-development-480.webp",
+          "jpeg": "public/images/responsive/mobile-app-development-480.jpg"
+        },
+        {
+          "width": 768,
+          "height": 480,
+          "avif": "public/images/responsive/mobile-app-development-768.avif",
+          "webp": "public/images/responsive/mobile-app-development-768.webp",
+          "jpeg": "public/images/responsive/mobile-app-development-768.jpg"
+        },
+        {
+          "width": 1080,
+          "height": 675,
+          "avif": "public/images/responsive/mobile-app-development-1080.avif",
+          "webp": "public/images/responsive/mobile-app-development-1080.webp",
+          "jpeg": "public/images/responsive/mobile-app-development-1080.jpg"
+        },
+        {
+          "width": 1440,
+          "height": 900,
+          "avif": "public/images/responsive/mobile-app-development-1440.avif",
+          "webp": "public/images/responsive/mobile-app-development-1440.webp",
+          "jpeg": "public/images/responsive/mobile-app-development-1440.jpg"
+        },
+        {
+          "width": 1920,
+          "height": 1200,
+          "avif": "public/images/responsive/mobile-app-development-1920.avif",
+          "webp": "public/images/responsive/mobile-app-development-1920.webp",
+          "jpeg": "public/images/responsive/mobile-app-development-1920.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "ngo-industry",
+      "source": "source-assets/images/ngo-industry-source.webp",
+      "originalPublicSource": "public/images/ngo-industry-premium.webp",
+      "sourceResolution": "4096x2560",
+      "sourceType": "project-local generated/processed image",
+      "legalUse": "No external hotlink. Treat as project-local generated asset; owner visual/legal approval required before final launch.",
+      "checklistStatus": "technical pass, owner visual approval required",
+      "mobileSafeCrop": true,
+      "skippedWidths": [],
+      "outputs": [
+        {
+          "width": 480,
+          "height": 300,
+          "avif": "public/images/responsive/ngo-industry-480.avif",
+          "webp": "public/images/responsive/ngo-industry-480.webp",
+          "jpeg": "public/images/responsive/ngo-industry-480.jpg"
+        },
+        {
+          "width": 768,
+          "height": 480,
+          "avif": "public/images/responsive/ngo-industry-768.avif",
+          "webp": "public/images/responsive/ngo-industry-768.webp",
+          "jpeg": "public/images/responsive/ngo-industry-768.jpg"
+        },
+        {
+          "width": 1080,
+          "height": 675,
+          "avif": "public/images/responsive/ngo-industry-1080.avif",
+          "webp": "public/images/responsive/ngo-industry-1080.webp",
+          "jpeg": "public/images/responsive/ngo-industry-1080.jpg"
+        },
+        {
+          "width": 1440,
+          "height": 900,
+          "avif": "public/images/responsive/ngo-industry-1440.avif",
+          "webp": "public/images/responsive/ngo-industry-1440.webp",
+          "jpeg": "public/images/responsive/ngo-industry-1440.jpg"
+        },
+        {
+          "width": 1920,
+          "height": 1200,
+          "avif": "public/images/responsive/ngo-industry-1920.avif",
+          "webp": "public/images/responsive/ngo-industry-1920.webp",
+          "jpeg": "public/images/responsive/ngo-industry-1920.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "organization-industry",
+      "source": "source-assets/images/organization-industry-source.webp",
+      "originalPublicSource": "public/images/organization-industry-premium.webp",
+      "sourceResolution": "4096x2560",
+      "sourceType": "project-local generated/processed image",
+      "legalUse": "No external hotlink. Treat as project-local generated asset; owner visual/legal approval required before final launch.",
+      "checklistStatus": "technical pass, owner visual approval required",
+      "mobileSafeCrop": true,
+      "skippedWidths": [],
+      "outputs": [
+        {
+          "width": 480,
+          "height": 300,
+          "avif": "public/images/responsive/organization-industry-480.avif",
+          "webp": "public/images/responsive/organization-industry-480.webp",
+          "jpeg": "public/images/responsive/organization-industry-480.jpg"
+        },
+        {
+          "width": 768,
+          "height": 480,
+          "avif": "public/images/responsive/organization-industry-768.avif",
+          "webp": "public/images/responsive/organization-industry-768.webp",
+          "jpeg": "public/images/responsive/organization-industry-768.jpg"
+        },
+        {
+          "width": 1080,
+          "height": 675,
+          "avif": "public/images/responsive/organization-industry-1080.avif",
+          "webp": "public/images/responsive/organization-industry-1080.webp",
+          "jpeg": "public/images/responsive/organization-industry-1080.jpg"
+        },
+        {
+          "width": 1440,
+          "height": 900,
+          "avif": "public/images/responsive/organization-industry-1440.avif",
+          "webp": "public/images/responsive/organization-industry-1440.webp",
+          "jpeg": "public/images/responsive/organization-industry-1440.jpg"
+        },
+        {
+          "width": 1920,
+          "height": 1200,
+          "avif": "public/images/responsive/organization-industry-1920.avif",
+          "webp": "public/images/responsive/organization-industry-1920.webp",
+          "jpeg": "public/images/responsive/organization-industry-1920.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "payroll-software-dashboard",
+      "source": "source-assets/images/payroll-software-dashboard-source.webp",
+      "originalPublicSource": "public/images/payroll-software-dashboard-premium.webp",
+      "sourceResolution": "4096x2560",
+      "sourceType": "project-local generated/processed image",
+      "legalUse": "No external hotlink. Treat as project-local generated asset; owner visual/legal approval required before final launch.",
+      "checklistStatus": "technical pass, owner visual approval required",
+      "mobileSafeCrop": true,
+      "skippedWidths": [],
+      "outputs": [
+        {
+          "width": 480,
+          "height": 300,
+          "avif": "public/images/responsive/payroll-software-dashboard-480.avif",
+          "webp": "public/images/responsive/payroll-software-dashboard-480.webp",
+          "jpeg": "public/images/responsive/payroll-software-dashboard-480.jpg"
+        },
+        {
+          "width": 768,
+          "height": 480,
+          "avif": "public/images/responsive/payroll-software-dashboard-768.avif",
+          "webp": "public/images/responsive/payroll-software-dashboard-768.webp",
+          "jpeg": "public/images/responsive/payroll-software-dashboard-768.jpg"
+        },
+        {
+          "width": 1080,
+          "height": 675,
+          "avif": "public/images/responsive/payroll-software-dashboard-1080.avif",
+          "webp": "public/images/responsive/payroll-software-dashboard-1080.webp",
+          "jpeg": "public/images/responsive/payroll-software-dashboard-1080.jpg"
+        },
+        {
+          "width": 1440,
+          "height": 900,
+          "avif": "public/images/responsive/payroll-software-dashboard-1440.avif",
+          "webp": "public/images/responsive/payroll-software-dashboard-1440.webp",
+          "jpeg": "public/images/responsive/payroll-software-dashboard-1440.jpg"
+        },
+        {
+          "width": 1920,
+          "height": 1200,
+          "avif": "public/images/responsive/payroll-software-dashboard-1920.avif",
+          "webp": "public/images/responsive/payroll-software-dashboard-1920.webp",
+          "jpeg": "public/images/responsive/payroll-software-dashboard-1920.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "payroll-software",
+      "source": "source-assets/images/payroll-software-source.webp",
+      "originalPublicSource": "public/images/payroll-software-premium.webp",
+      "sourceResolution": "4096x2560",
+      "sourceType": "project-local generated/processed image",
+      "legalUse": "No external hotlink. Treat as project-local generated asset; owner visual/legal approval required before final launch.",
+      "checklistStatus": "technical pass, owner visual approval required",
+      "mobileSafeCrop": true,
+      "skippedWidths": [],
+      "outputs": [
+        {
+          "width": 480,
+          "height": 300,
+          "avif": "public/images/responsive/payroll-software-480.avif",
+          "webp": "public/images/responsive/payroll-software-480.webp",
+          "jpeg": "public/images/responsive/payroll-software-480.jpg"
+        },
+        {
+          "width": 768,
+          "height": 480,
+          "avif": "public/images/responsive/payroll-software-768.avif",
+          "webp": "public/images/responsive/payroll-software-768.webp",
+          "jpeg": "public/images/responsive/payroll-software-768.jpg"
+        },
+        {
+          "width": 1080,
+          "height": 675,
+          "avif": "public/images/responsive/payroll-software-1080.avif",
+          "webp": "public/images/responsive/payroll-software-1080.webp",
+          "jpeg": "public/images/responsive/payroll-software-1080.jpg"
+        },
+        {
+          "width": 1440,
+          "height": 900,
+          "avif": "public/images/responsive/payroll-software-1440.avif",
+          "webp": "public/images/responsive/payroll-software-1440.webp",
+          "jpeg": "public/images/responsive/payroll-software-1440.jpg"
+        },
+        {
+          "width": 1920,
+          "height": 1200,
+          "avif": "public/images/responsive/payroll-software-1920.avif",
+          "webp": "public/images/responsive/payroll-software-1920.webp",
+          "jpeg": "public/images/responsive/payroll-software-1920.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "pos-software",
+      "source": "source-assets/images/pos-software-source.webp",
+      "originalPublicSource": "public/images/pos-software-premium.webp",
+      "sourceResolution": "4096x2560",
+      "sourceType": "project-local generated/processed image",
+      "legalUse": "No external hotlink. Treat as project-local generated asset; owner visual/legal approval required before final launch.",
+      "checklistStatus": "technical pass, owner visual approval required",
+      "mobileSafeCrop": true,
+      "skippedWidths": [],
+      "outputs": [
+        {
+          "width": 480,
+          "height": 300,
+          "avif": "public/images/responsive/pos-software-480.avif",
+          "webp": "public/images/responsive/pos-software-480.webp",
+          "jpeg": "public/images/responsive/pos-software-480.jpg"
+        },
+        {
+          "width": 768,
+          "height": 480,
+          "avif": "public/images/responsive/pos-software-768.avif",
+          "webp": "public/images/responsive/pos-software-768.webp",
+          "jpeg": "public/images/responsive/pos-software-768.jpg"
+        },
+        {
+          "width": 1080,
+          "height": 675,
+          "avif": "public/images/responsive/pos-software-1080.avif",
+          "webp": "public/images/responsive/pos-software-1080.webp",
+          "jpeg": "public/images/responsive/pos-software-1080.jpg"
+        },
+        {
+          "width": 1440,
+          "height": 900,
+          "avif": "public/images/responsive/pos-software-1440.avif",
+          "webp": "public/images/responsive/pos-software-1440.webp",
+          "jpeg": "public/images/responsive/pos-software-1440.jpg"
+        },
+        {
+          "width": 1920,
+          "height": 1200,
+          "avif": "public/images/responsive/pos-software-1920.avif",
+          "webp": "public/images/responsive/pos-software-1920.webp",
+          "jpeg": "public/images/responsive/pos-software-1920.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "real-estate-industry",
+      "source": "source-assets/images/real-estate-industry-source.webp",
+      "originalPublicSource": "public/images/real-estate-industry-premium.webp",
+      "sourceResolution": "4096x2560",
+      "sourceType": "project-local generated/processed image",
+      "legalUse": "No external hotlink. Treat as project-local generated asset; owner visual/legal approval required before final launch.",
+      "checklistStatus": "technical pass, owner visual approval required",
+      "mobileSafeCrop": true,
+      "skippedWidths": [],
+      "outputs": [
+        {
+          "width": 480,
+          "height": 300,
+          "avif": "public/images/responsive/real-estate-industry-480.avif",
+          "webp": "public/images/responsive/real-estate-industry-480.webp",
+          "jpeg": "public/images/responsive/real-estate-industry-480.jpg"
+        },
+        {
+          "width": 768,
+          "height": 480,
+          "avif": "public/images/responsive/real-estate-industry-768.avif",
+          "webp": "public/images/responsive/real-estate-industry-768.webp",
+          "jpeg": "public/images/responsive/real-estate-industry-768.jpg"
+        },
+        {
+          "width": 1080,
+          "height": 675,
+          "avif": "public/images/responsive/real-estate-industry-1080.avif",
+          "webp": "public/images/responsive/real-estate-industry-1080.webp",
+          "jpeg": "public/images/responsive/real-estate-industry-1080.jpg"
+        },
+        {
+          "width": 1440,
+          "height": 900,
+          "avif": "public/images/responsive/real-estate-industry-1440.avif",
+          "webp": "public/images/responsive/real-estate-industry-1440.webp",
+          "jpeg": "public/images/responsive/real-estate-industry-1440.jpg"
+        },
+        {
+          "width": 1920,
+          "height": 1200,
+          "avif": "public/images/responsive/real-estate-industry-1920.avif",
+          "webp": "public/images/responsive/real-estate-industry-1920.webp",
+          "jpeg": "public/images/responsive/real-estate-industry-1920.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "restaurant-billing-software",
+      "source": "source-assets/images/restaurant-billing-software-source.webp",
+      "originalPublicSource": "public/images/restaurant-billing-software-premium.webp",
+      "sourceResolution": "4096x2560",
+      "sourceType": "project-local generated/processed image",
+      "legalUse": "No external hotlink. Treat as project-local generated asset; owner visual/legal approval required before final launch.",
+      "checklistStatus": "technical pass, owner visual approval required",
+      "mobileSafeCrop": true,
+      "skippedWidths": [],
+      "outputs": [
+        {
+          "width": 480,
+          "height": 300,
+          "avif": "public/images/responsive/restaurant-billing-software-480.avif",
+          "webp": "public/images/responsive/restaurant-billing-software-480.webp",
+          "jpeg": "public/images/responsive/restaurant-billing-software-480.jpg"
+        },
+        {
+          "width": 768,
+          "height": 480,
+          "avif": "public/images/responsive/restaurant-billing-software-768.avif",
+          "webp": "public/images/responsive/restaurant-billing-software-768.webp",
+          "jpeg": "public/images/responsive/restaurant-billing-software-768.jpg"
+        },
+        {
+          "width": 1080,
+          "height": 675,
+          "avif": "public/images/responsive/restaurant-billing-software-1080.avif",
+          "webp": "public/images/responsive/restaurant-billing-software-1080.webp",
+          "jpeg": "public/images/responsive/restaurant-billing-software-1080.jpg"
+        },
+        {
+          "width": 1440,
+          "height": 900,
+          "avif": "public/images/responsive/restaurant-billing-software-1440.avif",
+          "webp": "public/images/responsive/restaurant-billing-software-1440.webp",
+          "jpeg": "public/images/responsive/restaurant-billing-software-1440.jpg"
+        },
+        {
+          "width": 1920,
+          "height": 1200,
+          "avif": "public/images/responsive/restaurant-billing-software-1920.avif",
+          "webp": "public/images/responsive/restaurant-billing-software-1920.webp",
+          "jpeg": "public/images/responsive/restaurant-billing-software-1920.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "restaurant-industry",
+      "source": "source-assets/images/restaurant-industry-source.webp",
+      "originalPublicSource": "public/images/restaurant-industry-premium.webp",
+      "sourceResolution": "4096x2560",
+      "sourceType": "project-local generated/processed image",
+      "legalUse": "No external hotlink. Treat as project-local generated asset; owner visual/legal approval required before final launch.",
+      "checklistStatus": "technical pass, owner visual approval required",
+      "mobileSafeCrop": true,
+      "skippedWidths": [],
+      "outputs": [
+        {
+          "width": 480,
+          "height": 300,
+          "avif": "public/images/responsive/restaurant-industry-480.avif",
+          "webp": "public/images/responsive/restaurant-industry-480.webp",
+          "jpeg": "public/images/responsive/restaurant-industry-480.jpg"
+        },
+        {
+          "width": 768,
+          "height": 480,
+          "avif": "public/images/responsive/restaurant-industry-768.avif",
+          "webp": "public/images/responsive/restaurant-industry-768.webp",
+          "jpeg": "public/images/responsive/restaurant-industry-768.jpg"
+        },
+        {
+          "width": 1080,
+          "height": 675,
+          "avif": "public/images/responsive/restaurant-industry-1080.avif",
+          "webp": "public/images/responsive/restaurant-industry-1080.webp",
+          "jpeg": "public/images/responsive/restaurant-industry-1080.jpg"
+        },
+        {
+          "width": 1440,
+          "height": 900,
+          "avif": "public/images/responsive/restaurant-industry-1440.avif",
+          "webp": "public/images/responsive/restaurant-industry-1440.webp",
+          "jpeg": "public/images/responsive/restaurant-industry-1440.jpg"
+        },
+        {
+          "width": 1920,
+          "height": 1200,
+          "avif": "public/images/responsive/restaurant-industry-1920.avif",
+          "webp": "public/images/responsive/restaurant-industry-1920.webp",
+          "jpeg": "public/images/responsive/restaurant-industry-1920.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "restaurant-inventory-software",
+      "source": "source-assets/images/restaurant-inventory-software-source.webp",
+      "originalPublicSource": "public/images/restaurant-inventory-software-premium.webp",
+      "sourceResolution": "4096x2560",
+      "sourceType": "project-local generated/processed image",
+      "legalUse": "No external hotlink. Treat as project-local generated asset; owner visual/legal approval required before final launch.",
+      "checklistStatus": "technical pass, owner visual approval required",
+      "mobileSafeCrop": true,
+      "skippedWidths": [],
+      "outputs": [
+        {
+          "width": 480,
+          "height": 300,
+          "avif": "public/images/responsive/restaurant-inventory-software-480.avif",
+          "webp": "public/images/responsive/restaurant-inventory-software-480.webp",
+          "jpeg": "public/images/responsive/restaurant-inventory-software-480.jpg"
+        },
+        {
+          "width": 768,
+          "height": 480,
+          "avif": "public/images/responsive/restaurant-inventory-software-768.avif",
+          "webp": "public/images/responsive/restaurant-inventory-software-768.webp",
+          "jpeg": "public/images/responsive/restaurant-inventory-software-768.jpg"
+        },
+        {
+          "width": 1080,
+          "height": 675,
+          "avif": "public/images/responsive/restaurant-inventory-software-1080.avif",
+          "webp": "public/images/responsive/restaurant-inventory-software-1080.webp",
+          "jpeg": "public/images/responsive/restaurant-inventory-software-1080.jpg"
+        },
+        {
+          "width": 1440,
+          "height": 900,
+          "avif": "public/images/responsive/restaurant-inventory-software-1440.avif",
+          "webp": "public/images/responsive/restaurant-inventory-software-1440.webp",
+          "jpeg": "public/images/responsive/restaurant-inventory-software-1440.jpg"
+        },
+        {
+          "width": 1920,
+          "height": 1200,
+          "avif": "public/images/responsive/restaurant-inventory-software-1920.avif",
+          "webp": "public/images/responsive/restaurant-inventory-software-1920.webp",
+          "jpeg": "public/images/responsive/restaurant-inventory-software-1920.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "restaurant-pos-software",
+      "source": "source-assets/images/restaurant-pos-software-source.webp",
+      "originalPublicSource": "public/images/restaurant-pos-software-premium.webp",
+      "sourceResolution": "4096x2560",
+      "sourceType": "project-local generated/processed image",
+      "legalUse": "No external hotlink. Treat as project-local generated asset; owner visual/legal approval required before final launch.",
+      "checklistStatus": "technical pass, owner visual approval required",
+      "mobileSafeCrop": true,
+      "skippedWidths": [],
+      "outputs": [
+        {
+          "width": 480,
+          "height": 300,
+          "avif": "public/images/responsive/restaurant-pos-software-480.avif",
+          "webp": "public/images/responsive/restaurant-pos-software-480.webp",
+          "jpeg": "public/images/responsive/restaurant-pos-software-480.jpg"
+        },
+        {
+          "width": 768,
+          "height": 480,
+          "avif": "public/images/responsive/restaurant-pos-software-768.avif",
+          "webp": "public/images/responsive/restaurant-pos-software-768.webp",
+          "jpeg": "public/images/responsive/restaurant-pos-software-768.jpg"
+        },
+        {
+          "width": 1080,
+          "height": 675,
+          "avif": "public/images/responsive/restaurant-pos-software-1080.avif",
+          "webp": "public/images/responsive/restaurant-pos-software-1080.webp",
+          "jpeg": "public/images/responsive/restaurant-pos-software-1080.jpg"
+        },
+        {
+          "width": 1440,
+          "height": 900,
+          "avif": "public/images/responsive/restaurant-pos-software-1440.avif",
+          "webp": "public/images/responsive/restaurant-pos-software-1440.webp",
+          "jpeg": "public/images/responsive/restaurant-pos-software-1440.jpg"
+        },
+        {
+          "width": 1920,
+          "height": 1200,
+          "avif": "public/images/responsive/restaurant-pos-software-1920.avif",
+          "webp": "public/images/responsive/restaurant-pos-software-1920.webp",
+          "jpeg": "public/images/responsive/restaurant-pos-software-1920.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "restaurant-software",
+      "source": "source-assets/images/restaurant-software-source.webp",
+      "originalPublicSource": "public/images/restaurant-software-premium.webp",
+      "sourceResolution": "4096x2560",
+      "sourceType": "project-local generated/processed image",
+      "legalUse": "No external hotlink. Treat as project-local generated asset; owner visual/legal approval required before final launch.",
+      "checklistStatus": "technical pass, owner visual approval required",
+      "mobileSafeCrop": true,
+      "skippedWidths": [],
+      "outputs": [
+        {
+          "width": 480,
+          "height": 300,
+          "avif": "public/images/responsive/restaurant-software-480.avif",
+          "webp": "public/images/responsive/restaurant-software-480.webp",
+          "jpeg": "public/images/responsive/restaurant-software-480.jpg"
+        },
+        {
+          "width": 768,
+          "height": 480,
+          "avif": "public/images/responsive/restaurant-software-768.avif",
+          "webp": "public/images/responsive/restaurant-software-768.webp",
+          "jpeg": "public/images/responsive/restaurant-software-768.jpg"
+        },
+        {
+          "width": 1080,
+          "height": 675,
+          "avif": "public/images/responsive/restaurant-software-1080.avif",
+          "webp": "public/images/responsive/restaurant-software-1080.webp",
+          "jpeg": "public/images/responsive/restaurant-software-1080.jpg"
+        },
+        {
+          "width": 1440,
+          "height": 900,
+          "avif": "public/images/responsive/restaurant-software-1440.avif",
+          "webp": "public/images/responsive/restaurant-software-1440.webp",
+          "jpeg": "public/images/responsive/restaurant-software-1440.jpg"
+        },
+        {
+          "width": 1920,
+          "height": 1200,
+          "avif": "public/images/responsive/restaurant-software-1920.avif",
+          "webp": "public/images/responsive/restaurant-software-1920.webp",
+          "jpeg": "public/images/responsive/restaurant-software-1920.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "retail-industry",
+      "source": "source-assets/images/retail-industry-source.webp",
+      "originalPublicSource": "public/images/retail-industry-premium.webp",
+      "sourceResolution": "4096x2560",
+      "sourceType": "project-local generated/processed image",
+      "legalUse": "No external hotlink. Treat as project-local generated asset; owner visual/legal approval required before final launch.",
+      "checklistStatus": "technical pass, owner visual approval required",
+      "mobileSafeCrop": true,
+      "skippedWidths": [],
+      "outputs": [
+        {
+          "width": 480,
+          "height": 300,
+          "avif": "public/images/responsive/retail-industry-480.avif",
+          "webp": "public/images/responsive/retail-industry-480.webp",
+          "jpeg": "public/images/responsive/retail-industry-480.jpg"
+        },
+        {
+          "width": 768,
+          "height": 480,
+          "avif": "public/images/responsive/retail-industry-768.avif",
+          "webp": "public/images/responsive/retail-industry-768.webp",
+          "jpeg": "public/images/responsive/retail-industry-768.jpg"
+        },
+        {
+          "width": 1080,
+          "height": 675,
+          "avif": "public/images/responsive/retail-industry-1080.avif",
+          "webp": "public/images/responsive/retail-industry-1080.webp",
+          "jpeg": "public/images/responsive/retail-industry-1080.jpg"
+        },
+        {
+          "width": 1440,
+          "height": 900,
+          "avif": "public/images/responsive/retail-industry-1440.avif",
+          "webp": "public/images/responsive/retail-industry-1440.webp",
+          "jpeg": "public/images/responsive/retail-industry-1440.jpg"
+        },
+        {
+          "width": 1920,
+          "height": 1200,
+          "avif": "public/images/responsive/retail-industry-1920.avif",
+          "webp": "public/images/responsive/retail-industry-1920.webp",
+          "jpeg": "public/images/responsive/retail-industry-1920.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "school-erp-dashboard",
+      "source": "source-assets/images/school-erp-dashboard-source.webp",
+      "originalPublicSource": "public/images/school-erp-dashboard-premium.webp",
+      "sourceResolution": "4096x2560",
+      "sourceType": "project-local generated/processed image",
+      "legalUse": "No external hotlink. Treat as project-local generated asset; owner visual/legal approval required before final launch.",
+      "checklistStatus": "technical pass, owner visual approval required",
+      "mobileSafeCrop": true,
+      "skippedWidths": [],
+      "outputs": [
+        {
+          "width": 480,
+          "height": 300,
+          "avif": "public/images/responsive/school-erp-dashboard-480.avif",
+          "webp": "public/images/responsive/school-erp-dashboard-480.webp",
+          "jpeg": "public/images/responsive/school-erp-dashboard-480.jpg"
+        },
+        {
+          "width": 768,
+          "height": 480,
+          "avif": "public/images/responsive/school-erp-dashboard-768.avif",
+          "webp": "public/images/responsive/school-erp-dashboard-768.webp",
+          "jpeg": "public/images/responsive/school-erp-dashboard-768.jpg"
+        },
+        {
+          "width": 1080,
+          "height": 675,
+          "avif": "public/images/responsive/school-erp-dashboard-1080.avif",
+          "webp": "public/images/responsive/school-erp-dashboard-1080.webp",
+          "jpeg": "public/images/responsive/school-erp-dashboard-1080.jpg"
+        },
+        {
+          "width": 1440,
+          "height": 900,
+          "avif": "public/images/responsive/school-erp-dashboard-1440.avif",
+          "webp": "public/images/responsive/school-erp-dashboard-1440.webp",
+          "jpeg": "public/images/responsive/school-erp-dashboard-1440.jpg"
+        },
+        {
+          "width": 1920,
+          "height": 1200,
+          "avif": "public/images/responsive/school-erp-dashboard-1920.avif",
+          "webp": "public/images/responsive/school-erp-dashboard-1920.webp",
+          "jpeg": "public/images/responsive/school-erp-dashboard-1920.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "school-erp",
+      "source": "source-assets/images/school-erp-source.webp",
+      "originalPublicSource": "public/images/school-erp-premium.webp",
+      "sourceResolution": "4096x2560",
+      "sourceType": "project-local generated/processed image",
+      "legalUse": "No external hotlink. Treat as project-local generated asset; owner visual/legal approval required before final launch.",
+      "checklistStatus": "technical pass, owner visual approval required",
+      "mobileSafeCrop": true,
+      "skippedWidths": [],
+      "outputs": [
+        {
+          "width": 480,
+          "height": 300,
+          "avif": "public/images/responsive/school-erp-480.avif",
+          "webp": "public/images/responsive/school-erp-480.webp",
+          "jpeg": "public/images/responsive/school-erp-480.jpg"
+        },
+        {
+          "width": 768,
+          "height": 480,
+          "avif": "public/images/responsive/school-erp-768.avif",
+          "webp": "public/images/responsive/school-erp-768.webp",
+          "jpeg": "public/images/responsive/school-erp-768.jpg"
+        },
+        {
+          "width": 1080,
+          "height": 675,
+          "avif": "public/images/responsive/school-erp-1080.avif",
+          "webp": "public/images/responsive/school-erp-1080.webp",
+          "jpeg": "public/images/responsive/school-erp-1080.jpg"
+        },
+        {
+          "width": 1440,
+          "height": 900,
+          "avif": "public/images/responsive/school-erp-1440.avif",
+          "webp": "public/images/responsive/school-erp-1440.webp",
+          "jpeg": "public/images/responsive/school-erp-1440.jpg"
+        },
+        {
+          "width": 1920,
+          "height": 1200,
+          "avif": "public/images/responsive/school-erp-1920.avif",
+          "webp": "public/images/responsive/school-erp-1920.webp",
+          "jpeg": "public/images/responsive/school-erp-1920.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "school-industry",
+      "source": "source-assets/images/school-industry-source.webp",
+      "originalPublicSource": "public/images/school-industry-premium.webp",
+      "sourceResolution": "4096x2560",
+      "sourceType": "project-local generated/processed image",
+      "legalUse": "No external hotlink. Treat as project-local generated asset; owner visual/legal approval required before final launch.",
+      "checklistStatus": "technical pass, owner visual approval required",
+      "mobileSafeCrop": true,
+      "skippedWidths": [],
+      "outputs": [
+        {
+          "width": 480,
+          "height": 300,
+          "avif": "public/images/responsive/school-industry-480.avif",
+          "webp": "public/images/responsive/school-industry-480.webp",
+          "jpeg": "public/images/responsive/school-industry-480.jpg"
+        },
+        {
+          "width": 768,
+          "height": 480,
+          "avif": "public/images/responsive/school-industry-768.avif",
+          "webp": "public/images/responsive/school-industry-768.webp",
+          "jpeg": "public/images/responsive/school-industry-768.jpg"
+        },
+        {
+          "width": 1080,
+          "height": 675,
+          "avif": "public/images/responsive/school-industry-1080.avif",
+          "webp": "public/images/responsive/school-industry-1080.webp",
+          "jpeg": "public/images/responsive/school-industry-1080.jpg"
+        },
+        {
+          "width": 1440,
+          "height": 900,
+          "avif": "public/images/responsive/school-industry-1440.avif",
+          "webp": "public/images/responsive/school-industry-1440.webp",
+          "jpeg": "public/images/responsive/school-industry-1440.jpg"
+        },
+        {
+          "width": 1920,
+          "height": 1200,
+          "avif": "public/images/responsive/school-industry-1920.avif",
+          "webp": "public/images/responsive/school-industry-1920.webp",
+          "jpeg": "public/images/responsive/school-industry-1920.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "seo-services",
+      "source": "source-assets/images/seo-services-source.webp",
+      "originalPublicSource": "public/images/seo-services-premium.webp",
+      "sourceResolution": "4096x2560",
+      "sourceType": "project-local generated/processed image",
+      "legalUse": "No external hotlink. Treat as project-local generated asset; owner visual/legal approval required before final launch.",
+      "checklistStatus": "technical pass, owner visual approval required",
+      "mobileSafeCrop": true,
+      "skippedWidths": [],
+      "outputs": [
+        {
+          "width": 480,
+          "height": 300,
+          "avif": "public/images/responsive/seo-services-480.avif",
+          "webp": "public/images/responsive/seo-services-480.webp",
+          "jpeg": "public/images/responsive/seo-services-480.jpg"
+        },
+        {
+          "width": 768,
+          "height": 480,
+          "avif": "public/images/responsive/seo-services-768.avif",
+          "webp": "public/images/responsive/seo-services-768.webp",
+          "jpeg": "public/images/responsive/seo-services-768.jpg"
+        },
+        {
+          "width": 1080,
+          "height": 675,
+          "avif": "public/images/responsive/seo-services-1080.avif",
+          "webp": "public/images/responsive/seo-services-1080.webp",
+          "jpeg": "public/images/responsive/seo-services-1080.jpg"
+        },
+        {
+          "width": 1440,
+          "height": 900,
+          "avif": "public/images/responsive/seo-services-1440.avif",
+          "webp": "public/images/responsive/seo-services-1440.webp",
+          "jpeg": "public/images/responsive/seo-services-1440.jpg"
+        },
+        {
+          "width": 1920,
+          "height": 1200,
+          "avif": "public/images/responsive/seo-services-1920.avif",
+          "webp": "public/images/responsive/seo-services-1920.webp",
+          "jpeg": "public/images/responsive/seo-services-1920.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "software-maintenance",
+      "source": "source-assets/images/software-maintenance-source.webp",
+      "originalPublicSource": "public/images/software-maintenance-premium.webp",
+      "sourceResolution": "4096x2560",
+      "sourceType": "project-local generated/processed image",
+      "legalUse": "No external hotlink. Treat as project-local generated asset; owner visual/legal approval required before final launch.",
+      "checklistStatus": "technical pass, owner visual approval required",
+      "mobileSafeCrop": true,
+      "skippedWidths": [],
+      "outputs": [
+        {
+          "width": 480,
+          "height": 300,
+          "avif": "public/images/responsive/software-maintenance-480.avif",
+          "webp": "public/images/responsive/software-maintenance-480.webp",
+          "jpeg": "public/images/responsive/software-maintenance-480.jpg"
+        },
+        {
+          "width": 768,
+          "height": 480,
+          "avif": "public/images/responsive/software-maintenance-768.avif",
+          "webp": "public/images/responsive/software-maintenance-768.webp",
+          "jpeg": "public/images/responsive/software-maintenance-768.jpg"
+        },
+        {
+          "width": 1080,
+          "height": 675,
+          "avif": "public/images/responsive/software-maintenance-1080.avif",
+          "webp": "public/images/responsive/software-maintenance-1080.webp",
+          "jpeg": "public/images/responsive/software-maintenance-1080.jpg"
+        },
+        {
+          "width": 1440,
+          "height": 900,
+          "avif": "public/images/responsive/software-maintenance-1440.avif",
+          "webp": "public/images/responsive/software-maintenance-1440.webp",
+          "jpeg": "public/images/responsive/software-maintenance-1440.jpg"
+        },
+        {
+          "width": 1920,
+          "height": 1200,
+          "avif": "public/images/responsive/software-maintenance-1920.avif",
+          "webp": "public/images/responsive/software-maintenance-1920.webp",
+          "jpeg": "public/images/responsive/software-maintenance-1920.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "startup-industry",
+      "source": "source-assets/images/startup-industry-source.webp",
+      "originalPublicSource": "public/images/startup-industry-premium.webp",
+      "sourceResolution": "4096x2560",
+      "sourceType": "project-local generated/processed image",
+      "legalUse": "No external hotlink. Treat as project-local generated asset; owner visual/legal approval required before final launch.",
+      "checklistStatus": "technical pass, owner visual approval required",
+      "mobileSafeCrop": true,
+      "skippedWidths": [],
+      "outputs": [
+        {
+          "width": 480,
+          "height": 300,
+          "avif": "public/images/responsive/startup-industry-480.avif",
+          "webp": "public/images/responsive/startup-industry-480.webp",
+          "jpeg": "public/images/responsive/startup-industry-480.jpg"
+        },
+        {
+          "width": 768,
+          "height": 480,
+          "avif": "public/images/responsive/startup-industry-768.avif",
+          "webp": "public/images/responsive/startup-industry-768.webp",
+          "jpeg": "public/images/responsive/startup-industry-768.jpg"
+        },
+        {
+          "width": 1080,
+          "height": 675,
+          "avif": "public/images/responsive/startup-industry-1080.avif",
+          "webp": "public/images/responsive/startup-industry-1080.webp",
+          "jpeg": "public/images/responsive/startup-industry-1080.jpg"
+        },
+        {
+          "width": 1440,
+          "height": 900,
+          "avif": "public/images/responsive/startup-industry-1440.avif",
+          "webp": "public/images/responsive/startup-industry-1440.webp",
+          "jpeg": "public/images/responsive/startup-industry-1440.jpg"
+        },
+        {
+          "width": 1920,
+          "height": 1200,
+          "avif": "public/images/responsive/startup-industry-1920.avif",
+          "webp": "public/images/responsive/startup-industry-1920.webp",
+          "jpeg": "public/images/responsive/startup-industry-1920.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "ui-ux-design",
+      "source": "source-assets/images/ui-ux-design-source.webp",
+      "originalPublicSource": "public/images/ui-ux-design-premium.webp",
+      "sourceResolution": "4096x2560",
+      "sourceType": "project-local generated/processed image",
+      "legalUse": "No external hotlink. Treat as project-local generated asset; owner visual/legal approval required before final launch.",
+      "checklistStatus": "technical pass, owner visual approval required",
+      "mobileSafeCrop": true,
+      "skippedWidths": [],
+      "outputs": [
+        {
+          "width": 480,
+          "height": 300,
+          "avif": "public/images/responsive/ui-ux-design-480.avif",
+          "webp": "public/images/responsive/ui-ux-design-480.webp",
+          "jpeg": "public/images/responsive/ui-ux-design-480.jpg"
+        },
+        {
+          "width": 768,
+          "height": 480,
+          "avif": "public/images/responsive/ui-ux-design-768.avif",
+          "webp": "public/images/responsive/ui-ux-design-768.webp",
+          "jpeg": "public/images/responsive/ui-ux-design-768.jpg"
+        },
+        {
+          "width": 1080,
+          "height": 675,
+          "avif": "public/images/responsive/ui-ux-design-1080.avif",
+          "webp": "public/images/responsive/ui-ux-design-1080.webp",
+          "jpeg": "public/images/responsive/ui-ux-design-1080.jpg"
+        },
+        {
+          "width": 1440,
+          "height": 900,
+          "avif": "public/images/responsive/ui-ux-design-1440.avif",
+          "webp": "public/images/responsive/ui-ux-design-1440.webp",
+          "jpeg": "public/images/responsive/ui-ux-design-1440.jpg"
+        },
+        {
+          "width": 1920,
+          "height": 1200,
+          "avif": "public/images/responsive/ui-ux-design-1920.avif",
+          "webp": "public/images/responsive/ui-ux-design-1920.webp",
+          "jpeg": "public/images/responsive/ui-ux-design-1920.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "university-administration-dashboard",
+      "source": "source-assets/images/university-administration-dashboard-source.webp",
+      "originalPublicSource": "public/images/university-administration-dashboard-premium.webp",
+      "sourceResolution": "4096x2560",
+      "sourceType": "project-local generated/processed image",
+      "legalUse": "No external hotlink. Treat as project-local generated asset; owner visual/legal approval required before final launch.",
+      "checklistStatus": "technical pass, owner visual approval required",
+      "mobileSafeCrop": true,
+      "skippedWidths": [],
+      "outputs": [
+        {
+          "width": 480,
+          "height": 300,
+          "avif": "public/images/responsive/university-administration-dashboard-480.avif",
+          "webp": "public/images/responsive/university-administration-dashboard-480.webp",
+          "jpeg": "public/images/responsive/university-administration-dashboard-480.jpg"
+        },
+        {
+          "width": 768,
+          "height": 480,
+          "avif": "public/images/responsive/university-administration-dashboard-768.avif",
+          "webp": "public/images/responsive/university-administration-dashboard-768.webp",
+          "jpeg": "public/images/responsive/university-administration-dashboard-768.jpg"
+        },
+        {
+          "width": 1080,
+          "height": 675,
+          "avif": "public/images/responsive/university-administration-dashboard-1080.avif",
+          "webp": "public/images/responsive/university-administration-dashboard-1080.webp",
+          "jpeg": "public/images/responsive/university-administration-dashboard-1080.jpg"
+        },
+        {
+          "width": 1440,
+          "height": 900,
+          "avif": "public/images/responsive/university-administration-dashboard-1440.avif",
+          "webp": "public/images/responsive/university-administration-dashboard-1440.webp",
+          "jpeg": "public/images/responsive/university-administration-dashboard-1440.jpg"
+        },
+        {
+          "width": 1920,
+          "height": 1200,
+          "avif": "public/images/responsive/university-administration-dashboard-1920.avif",
+          "webp": "public/images/responsive/university-administration-dashboard-1920.webp",
+          "jpeg": "public/images/responsive/university-administration-dashboard-1920.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "university-erp",
+      "source": "source-assets/images/university-erp-source.webp",
+      "originalPublicSource": "public/images/university-erp-premium.webp",
+      "sourceResolution": "4096x2560",
+      "sourceType": "project-local generated/processed image",
+      "legalUse": "No external hotlink. Treat as project-local generated asset; owner visual/legal approval required before final launch.",
+      "checklistStatus": "technical pass, owner visual approval required",
+      "mobileSafeCrop": true,
+      "skippedWidths": [],
+      "outputs": [
+        {
+          "width": 480,
+          "height": 300,
+          "avif": "public/images/responsive/university-erp-480.avif",
+          "webp": "public/images/responsive/university-erp-480.webp",
+          "jpeg": "public/images/responsive/university-erp-480.jpg"
+        },
+        {
+          "width": 768,
+          "height": 480,
+          "avif": "public/images/responsive/university-erp-768.avif",
+          "webp": "public/images/responsive/university-erp-768.webp",
+          "jpeg": "public/images/responsive/university-erp-768.jpg"
+        },
+        {
+          "width": 1080,
+          "height": 675,
+          "avif": "public/images/responsive/university-erp-1080.avif",
+          "webp": "public/images/responsive/university-erp-1080.webp",
+          "jpeg": "public/images/responsive/university-erp-1080.jpg"
+        },
+        {
+          "width": 1440,
+          "height": 900,
+          "avif": "public/images/responsive/university-erp-1440.avif",
+          "webp": "public/images/responsive/university-erp-1440.webp",
+          "jpeg": "public/images/responsive/university-erp-1440.jpg"
+        },
+        {
+          "width": 1920,
+          "height": 1200,
+          "avif": "public/images/responsive/university-erp-1920.avif",
+          "webp": "public/images/responsive/university-erp-1920.webp",
+          "jpeg": "public/images/responsive/university-erp-1920.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "university-industry",
+      "source": "source-assets/images/university-industry-source.webp",
+      "originalPublicSource": "public/images/university-industry-premium.webp",
+      "sourceResolution": "4096x2560",
+      "sourceType": "project-local generated/processed image",
+      "legalUse": "No external hotlink. Treat as project-local generated asset; owner visual/legal approval required before final launch.",
+      "checklistStatus": "technical pass, owner visual approval required",
+      "mobileSafeCrop": true,
+      "skippedWidths": [],
+      "outputs": [
+        {
+          "width": 480,
+          "height": 300,
+          "avif": "public/images/responsive/university-industry-480.avif",
+          "webp": "public/images/responsive/university-industry-480.webp",
+          "jpeg": "public/images/responsive/university-industry-480.jpg"
+        },
+        {
+          "width": 768,
+          "height": 480,
+          "avif": "public/images/responsive/university-industry-768.avif",
+          "webp": "public/images/responsive/university-industry-768.webp",
+          "jpeg": "public/images/responsive/university-industry-768.jpg"
+        },
+        {
+          "width": 1080,
+          "height": 675,
+          "avif": "public/images/responsive/university-industry-1080.avif",
+          "webp": "public/images/responsive/university-industry-1080.webp",
+          "jpeg": "public/images/responsive/university-industry-1080.jpg"
+        },
+        {
+          "width": 1440,
+          "height": 900,
+          "avif": "public/images/responsive/university-industry-1440.avif",
+          "webp": "public/images/responsive/university-industry-1440.webp",
+          "jpeg": "public/images/responsive/university-industry-1440.jpg"
+        },
+        {
+          "width": 1920,
+          "height": 1200,
+          "avif": "public/images/responsive/university-industry-1920.avif",
+          "webp": "public/images/responsive/university-industry-1920.webp",
+          "jpeg": "public/images/responsive/university-industry-1920.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "warehouse-management-dashboard",
+      "source": "source-assets/images/warehouse-management-dashboard-source.webp",
+      "originalPublicSource": "public/images/warehouse-management-dashboard-premium.webp",
+      "sourceResolution": "4096x2560",
+      "sourceType": "project-local generated/processed image",
+      "legalUse": "No external hotlink. Treat as project-local generated asset; owner visual/legal approval required before final launch.",
+      "checklistStatus": "technical pass, owner visual approval required",
+      "mobileSafeCrop": true,
+      "skippedWidths": [],
+      "outputs": [
+        {
+          "width": 480,
+          "height": 300,
+          "avif": "public/images/responsive/warehouse-management-dashboard-480.avif",
+          "webp": "public/images/responsive/warehouse-management-dashboard-480.webp",
+          "jpeg": "public/images/responsive/warehouse-management-dashboard-480.jpg"
+        },
+        {
+          "width": 768,
+          "height": 480,
+          "avif": "public/images/responsive/warehouse-management-dashboard-768.avif",
+          "webp": "public/images/responsive/warehouse-management-dashboard-768.webp",
+          "jpeg": "public/images/responsive/warehouse-management-dashboard-768.jpg"
+        },
+        {
+          "width": 1080,
+          "height": 675,
+          "avif": "public/images/responsive/warehouse-management-dashboard-1080.avif",
+          "webp": "public/images/responsive/warehouse-management-dashboard-1080.webp",
+          "jpeg": "public/images/responsive/warehouse-management-dashboard-1080.jpg"
+        },
+        {
+          "width": 1440,
+          "height": 900,
+          "avif": "public/images/responsive/warehouse-management-dashboard-1440.avif",
+          "webp": "public/images/responsive/warehouse-management-dashboard-1440.webp",
+          "jpeg": "public/images/responsive/warehouse-management-dashboard-1440.jpg"
+        },
+        {
+          "width": 1920,
+          "height": 1200,
+          "avif": "public/images/responsive/warehouse-management-dashboard-1920.avif",
+          "webp": "public/images/responsive/warehouse-management-dashboard-1920.webp",
+          "jpeg": "public/images/responsive/warehouse-management-dashboard-1920.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "warehouse-management",
+      "source": "source-assets/images/warehouse-management-source.webp",
+      "originalPublicSource": "public/images/warehouse-management-premium.webp",
+      "sourceResolution": "4096x2560",
+      "sourceType": "project-local generated/processed image",
+      "legalUse": "No external hotlink. Treat as project-local generated asset; owner visual/legal approval required before final launch.",
+      "checklistStatus": "technical pass, owner visual approval required",
+      "mobileSafeCrop": true,
+      "skippedWidths": [],
+      "outputs": [
+        {
+          "width": 480,
+          "height": 300,
+          "avif": "public/images/responsive/warehouse-management-480.avif",
+          "webp": "public/images/responsive/warehouse-management-480.webp",
+          "jpeg": "public/images/responsive/warehouse-management-480.jpg"
+        },
+        {
+          "width": 768,
+          "height": 480,
+          "avif": "public/images/responsive/warehouse-management-768.avif",
+          "webp": "public/images/responsive/warehouse-management-768.webp",
+          "jpeg": "public/images/responsive/warehouse-management-768.jpg"
+        },
+        {
+          "width": 1080,
+          "height": 675,
+          "avif": "public/images/responsive/warehouse-management-1080.avif",
+          "webp": "public/images/responsive/warehouse-management-1080.webp",
+          "jpeg": "public/images/responsive/warehouse-management-1080.jpg"
+        },
+        {
+          "width": 1440,
+          "height": 900,
+          "avif": "public/images/responsive/warehouse-management-1440.avif",
+          "webp": "public/images/responsive/warehouse-management-1440.webp",
+          "jpeg": "public/images/responsive/warehouse-management-1440.jpg"
+        },
+        {
+          "width": 1920,
+          "height": 1200,
+          "avif": "public/images/responsive/warehouse-management-1920.avif",
+          "webp": "public/images/responsive/warehouse-management-1920.webp",
+          "jpeg": "public/images/responsive/warehouse-management-1920.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "website-development",
+      "source": "source-assets/images/website-development-source.webp",
+      "originalPublicSource": "public/images/website-development-premium.webp",
+      "sourceResolution": "4096x2560",
+      "sourceType": "project-local generated/processed image",
+      "legalUse": "No external hotlink. Treat as project-local generated asset; owner visual/legal approval required before final launch.",
+      "checklistStatus": "technical pass, owner visual approval required",
+      "mobileSafeCrop": true,
+      "skippedWidths": [],
+      "outputs": [
+        {
+          "width": 480,
+          "height": 300,
+          "avif": "public/images/responsive/website-development-480.avif",
+          "webp": "public/images/responsive/website-development-480.webp",
+          "jpeg": "public/images/responsive/website-development-480.jpg"
+        },
+        {
+          "width": 768,
+          "height": 480,
+          "avif": "public/images/responsive/website-development-768.avif",
+          "webp": "public/images/responsive/website-development-768.webp",
+          "jpeg": "public/images/responsive/website-development-768.jpg"
+        },
+        {
+          "width": 1080,
+          "height": 675,
+          "avif": "public/images/responsive/website-development-1080.avif",
+          "webp": "public/images/responsive/website-development-1080.webp",
+          "jpeg": "public/images/responsive/website-development-1080.jpg"
+        },
+        {
+          "width": 1440,
+          "height": 900,
+          "avif": "public/images/responsive/website-development-1440.avif",
+          "webp": "public/images/responsive/website-development-1440.webp",
+          "jpeg": "public/images/responsive/website-development-1440.jpg"
+        },
+        {
+          "width": 1920,
+          "height": 1200,
+          "avif": "public/images/responsive/website-development-1920.avif",
+          "webp": "public/images/responsive/website-development-1920.webp",
+          "jpeg": "public/images/responsive/website-development-1920.jpg"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+# NGSPL GoDaddy static + PHP hybrid routing
+# Static Next.js export lives in public_html, PHP API lives in public_html/api -> symlinked or copied to backend/api
+
+Options -Indexes
+DirectoryIndex index.html
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+
+# -- AIITZone canonical domain (STEP 3-4): one-hop 301s --
+# www -> non-www
+RewriteCond %{HTTP_HOST} ^www\.aiitzone\.com$ [NC]
+RewriteRule ^(.*)$ https://aiitzone.com/$1 [R=301,L]
+# http -> https (for aiitzone)
+RewriteCond %{HTTPS} off
+RewriteCond %{HTTP_HOST} ^aiitzone\.com$ [NC]
+RewriteRule ^(.*)$ https://aiitzone.com/$1 [R=301,L]
+# old planned domain -> new (path-to-path, if ever indexed)
+RewriteCond %{HTTP_HOST} ^navjyotitechnologies\.com$ [OR]
+RewriteCond %{HTTP_HOST} ^www\.navjyotitechnologies\.com$ [NC]
+RewriteRule ^(.*)$ https://aiitzone.com/$1 [R=301,L]
+
+# Do not route real files/directories
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# Preserve PHP API routes -> route to backend
+# In GoDaddy, /api is physically present inside public_html/api (copy/symlink of backend/api)
+RewriteRule ^api/ - [L]
+
+# Static SPA fallback: serve static HTML for client-side portal routes
+# Next.js static export creates [route].html files
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{DOCUMENT_ROOT}/$1.html -f
+RewriteRule ^(.*)$ /$1.html [L]
+
+# Handle Next.js dynamic catch-all client routes (like /my-products/xyz)
+RewriteCond %{REQUEST_URI} ^/my-products/
+RewriteRule ^(.*)$ /my-products.html [L]
+
+RewriteCond %{REQUEST_URI} ^/customer/access/
+RewriteRule ^(.*)$ /customer/access.html [L]
+
+RewriteCond %{REQUEST_URI} ^/payment/success/
+RewriteRule ^(.*)$ /payment/success.html [L]
+
+</IfModule>
+
+# Security headers for downloads
+<FilesMatch "\.zip$">
+  Header set X-Content-Type-Options "nosniff"
+</FilesMatch>
+
+# Prevent access to sensitive files
+<FilesMatch "^\.env|\.sql$">
+  Require all denied
+</FilesMatch>

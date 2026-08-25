@@ -1,0 +1,230 @@
+/* ============================================================
+   Support Centre — page styles
+   ============================================================ */
+
+.docs-icon-tile {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 3rem;
+  height: 3rem;
+  flex: 0 0 auto;
+  border-radius: 0.85rem;
+  background: rgba(13, 131, 221, 0.1);
+  color: var(--accent-primary);
+  border: 1px solid rgba(13, 131, 221, 0.16);
+}
+
+/* ---------- Quick help cards ---------- */
+.support-quick-grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+}
+
+.support-quick-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  border: 1px solid var(--border-subtle);
+  background: var(--surface-primary);
+  border-radius: 1rem;
+  padding: 1.2rem 1.3rem;
+  box-shadow: var(--shadow-sm);
+  transition:
+    transform 220ms ease,
+    border-color 220ms ease,
+    box-shadow 220ms ease;
+}
+
+.support-quick-card:hover {
+  transform: translateY(-0.3rem);
+  border-color: var(--border-strong);
+  box-shadow: var(--shadow-md);
+}
+
+.support-quick-card__title {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.96rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.support-quick-card__desc {
+  font-size: 0.82rem;
+  line-height: 1.6;
+  color: var(--text-secondary);
+}
+
+/* ---------- Workflow ---------- */
+.support-workflow {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  counter-reset: support-step;
+}
+
+.support-workflow__step {
+  position: relative;
+  border: 1px solid var(--border-subtle);
+  background: var(--surface-primary);
+  border-radius: 1rem;
+  padding: 1.4rem 1.35rem;
+  box-shadow: var(--shadow-sm);
+  counter-increment: support-step;
+}
+
+.support-workflow__step::before {
+  content: counter(support-step);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.1rem;
+  height: 2.1rem;
+  border-radius: 9999px;
+  background: linear-gradient(135deg, var(--accent-primary), var(--accent-secondary));
+  color: #fff;
+  font-size: 0.9rem;
+  font-weight: 700;
+  margin-bottom: 0.9rem;
+}
+
+.support-workflow__step-title {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.support-workflow__step-desc {
+  margin-top: 0.5rem;
+  font-size: 0.83rem;
+  line-height: 1.65;
+  color: var(--text-secondary);
+}
+
+/* ---------- Expectations ---------- */
+.support-expectation {
+  border: 1px solid var(--border-subtle);
+  background: var(--surface-primary);
+  border-radius: 1rem;
+  padding: 1.2rem 1.3rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.support-expectation__title {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.support-expectation__desc {
+  margin-top: 0.5rem;
+  font-size: 0.82rem;
+  line-height: 1.65;
+  color: var(--text-secondary);
+}
+
+/* ---------- Self-service ---------- */
+.support-self-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.85rem;
+}
+
+.support-self-item__text {
+  flex: 1;
+  min-width: 0;
+}
+
+.support-self-item__title {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.support-self-item__desc {
+  margin-top: 0.25rem;
+  font-size: 0.82rem;
+  line-height: 1.6;
+  color: var(--text-secondary);
+}
+
+/* ---------- Form ---------- */
+.support-form {
+  display: grid;
+  gap: 1.1rem;
+}
+
+.support-form__row {
+  display: grid;
+  gap: 1.1rem;
+}
+
+@media (min-width: 640px) {
+  .support-form__row--2 {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.support-form__group {
+  display: grid;
+  gap: 0.4rem;
+}
+
+.support-form__legend {
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 0.6rem;
+}
+
+.support-form__radio-grid {
+  display: grid;
+  gap: 0.65rem;
+}
+
+.support-form__radio {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.7rem;
+  cursor: pointer;
+  font-size: 0.86rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+.support-form__radio input {
+  margin-top: 0.2rem;
+  accent-color: var(--accent-primary);
+}
+
+.support-form__radio-group {
+  border: 1px solid var(--border-subtle);
+  border-radius: 0.9rem;
+  padding: 0.85rem 1rem;
+  display: grid;
+  gap: 0.55rem;
+  background: color-mix(in srgb, var(--surface-primary) 92%, transparent);
+}
+
+.support-form__radio-group[data-checked="true"] {
+  border-color: var(--accent-primary);
+  box-shadow: 0 0 0 3px rgba(13, 131, 221, 0.1);
+}
+
+.support-form__radio-title {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.support-form__radio-helper {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  margin-left: 1.7rem;
+}

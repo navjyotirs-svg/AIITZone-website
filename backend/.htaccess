@@ -1,0 +1,31 @@
+# Prevent directory listing
+Options -Indexes
+
+# Protect private files
+<FilesMatch "^\.env|composer\.json|composer\.lock|\.sql|\.log|\.bak$">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
+
+# Allow CORS for API if needed (handled in PHP, but can be done here)
+# Header set Access-Control-Allow-Origin "*"
+
+# Static frontend fallback for Next.js (if public_html contains both)
+# This assumes API requests go to /api/ and everything else falls back to static files
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    
+    # Ignore API routes
+    RewriteCond %{REQUEST_URI} ^/api/ [NC]
+    RewriteRule ^ - [L]
+
+    # Next.js static routing fallback
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^(.*)$ $1.html [L]
+    
+    # Final fallback to index.html for SPA-like behavior if needed
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^(.*)$ index.html [L]
+</IfModule>

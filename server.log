@@ -1,0 +1,21 @@
+   ▲ Next.js 15.5.22
+   - Local:        http://localhost:3000
+   - Network:      http://192.168.1.9:3000
+   - Environments: .env.local
+
+ ✓ Starting...
+ ✓ Ready in 3.6s
+ ○ Compiling / ...
+ ✓ Compiled /services/[slug] in 57s (1613 modules)
+ GET /services/digital-marketing 200 in 31706ms
+ GET / 200 in 56968ms
+ ○ Compiling /favicon.ico ...
+ ✓ Compiled /favicon.ico in 1234ms (969 modules)
+ GET /favicon.ico 200 in 1632ms
+ ○ Compiling /_error ...
+ ✓ Compiled /_error in 8.5s (1821 modules)
+ GET / 500 in 9445ms
+ GET / 200 in 268ms
+ GET / 200 in 112ms
+ GET / 200 in 1205ms
+[?25h
