@@ -41,12 +41,12 @@ jobs:
     - name: Upload to GoDaddy cPanel
       run: |
         echo "Uploading deploy.zip to cPanel..."
-        curl -s -S -H "Authorization: Basic $(echo -n '${{ secrets.CPANEL_USERNAME }}:${{ secrets.CPANEL_PASSWORD }}' | base64)" \
+        curl -s -S -H "Authorization: cpanel ${{ secrets.CPANEL_USERNAME }}:${{ secrets.CPANEL_PASSWORD }}" \
              -F "file-1=@deploy.zip" \
              "https://${{ secrets.CPANEL_DOMAIN }}:2083/execute/Fileman/upload_files?dir=/home/${{ secrets.CPANEL_USERNAME }}/public_html"
              
     - name: Extract files on GoDaddy
       run: |
         echo "Extracting deploy.zip on server..."
-        curl -s -S -H "Authorization: Basic $(echo -n '${{ secrets.CPANEL_USERNAME }}:${{ secrets.CPANEL_PASSWORD }}' | base64)" \
+        curl -s -S -H "Authorization: cpanel ${{ secrets.CPANEL_USERNAME }}:${{ secrets.CPANEL_PASSWORD }}" \
              "https://${{ secrets.CPANEL_DOMAIN }}:2083/execute/Fileman/extract?sourcefiles=deploy.zip&dir=/home/${{ secrets.CPANEL_USERNAME }}/public_html"
