@@ -29,12 +29,18 @@ RewriteRule ^ - [L]
 RewriteRule ^api/ - [L]
 
 # TrailingSlash export (next.config trailingSlash:true) produces /route/index.html
-# For clean URLs like /services or /services/website-development:
-# If %{REQUEST_FILENAME} is a directory with index.html, DirectoryIndex will serve it.
-# But ensure non-trailing clean URL maps to its index.html when mod_dir does not kick in:
+# DirectoryIndex handles trailing slash (/about-us/ -> /about-us/index.html) automatically.
+# For non-trailing clean URLs (/about-us, /services/website-development) map to index.html:
 RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_URI} !/$
 RewriteCond %{DOCUMENT_ROOT}/$1/index.html -f
 RewriteRule ^(.*)$ /$1/index.html [L]
+
+# Also handle trailing slash clean URL double-check (if DirectoryIndex missed due to rewrite order):
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{DOCUMENT_ROOT}/$1/index.html -f
+RewriteRule ^(.*)/$ /$1/index.html [L]
 
 # Legacy flat HTML fallback (during transition, if any old flat files remain)
 RewriteCond %{REQUEST_FILENAME} !-f
