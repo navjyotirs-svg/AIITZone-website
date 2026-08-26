@@ -18,6 +18,8 @@ import {
   defaultOgImageAlt,
   siteUrl,
   tagline,
+  technologyBrand,
+  technologyDomain,
 } from "@/lib/seo";
 import "./globals.css";
 
@@ -40,22 +42,22 @@ const robotoCondensed = Roboto_Condensed({
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: `${tagline} | ${brand}`,
-    template: `%s | ${brand}`,
+    default: `Navjyoti Technology | Software, AI & Digital Solutions – AIITZone`,
+    template: `%s | Navjyoti Technology – AIITZone`,
   },
   description:
-    "AIITZone delivers AI solutions, enterprise software, HRMS, ERP, custom web and app development, digital automation, SEO and technology services for businesses in India and globally.",
+    "Navjyoti delivers software development, AI automation, ERP, CRM, HRMS, web and mobile solutions through AIITZone.com for businesses in Gurugram and beyond.",
   icons: {
     icon: siteLogo,
     shortcut: siteLogo,
     apple: siteLogo,
   },
   openGraph: {
-    title: `${tagline} | ${brand}`,
+    title: `Navjyoti Technology | Software, AI & Digital Solutions – AIITZone`,
     description:
-      "AIITZone — AI + IT Zone. Enterprise software, AI solutions, business automation and growth services for India and global businesses.",
+      "AIITZone.com is Navjyoti's dedicated technology platform — enterprise software, AI automation, ERP, CRM, HRMS, web and mobile solutions for businesses in Gurugram, Delhi NCR and across India.",
     url: siteUrl,
-    siteName: brand,
+    siteName: "Navjyoti Technology – AIITZone",
     locale: "en_IN",
     type: "website",
     images: [
@@ -69,9 +71,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: `${tagline} | ${brand}`,
+    title: `Navjyoti Technology | Software, AI & Digital Solutions – AIITZone`,
     description:
-      "AIITZone — AI, enterprise software, HRMS, ERP, web & app development, automation, SEO and digital growth for India and global markets.",
+      "Navjyoti's technology platform AIITZone.com — AI, enterprise software, HRMS, ERP, web & app development and automation for Gurugram and global businesses.",
     images: [defaultOgImage],
   },
 };
@@ -87,19 +89,20 @@ export default function RootLayout({ children }: { children: ReactNode }) {
   const organizationSchema = {
     "@context": "https://schema.org",
     "@type": "Organization",
-    name: brand,
-    alternateName: [brandLegal, "AI IT Zone", "AIIT Zone", "AIITZone", "A.I.I.T Zone", "AIIT"],
+    "@id": `${siteUrl}/#organization`,
+    name: brandLegal,
+    alternateName: [brand, "Navjyoti Global Solutions", "Navjyoti Global", "Navjyoti Technologies", "Navjyoti Technology"],
     legalName: brandLegal,
     url: siteUrl,
     logo: `${siteUrl}${siteLogo}`,
     slogan: tagline,
     description:
-      "AIITZone is the technology brand of Navjyoti Global Solutions Pvt. Ltd. — AIITZone provides AI solutions, enterprise software, HRMS, ERP, custom web & app development, automation, SEO and digital growth for India and global businesses.",
+      "Navjyoti Global Solutions Pvt. Ltd. provides enterprise software, AI and digital solutions through its technology platform AIITZone.com — delivering AI solutions, ERP, CRM, HRMS, custom web & mobile development, automation and digital growth for businesses in Gurugram, Delhi NCR and across India.",
     telephone: companyContact.phone,
     email: companyContact.email,
     address: {
       "@type": "PostalAddress",
-      streetAddress: "Gurugram",
+      streetAddress: companyContact.streetAddress,
       addressLocality: companyContact.city,
       addressRegion: companyContact.region,
       postalCode: companyContact.postalCode,
@@ -114,20 +117,33 @@ export default function RootLayout({ children }: { children: ReactNode }) {
       { "@type": "Country", name: "India" },
       { "@type": "AdministrativeArea", name: "Delhi NCR" },
       { "@type": "City", name: "Gurugram" },
+      { "@type": "City", name: "Gurgaon" },
     ],
     knowsAbout: [
+      "Software Development",
       "AI Solutions",
+      "AI Agents",
       "Enterprise Software",
-      "HRMS",
+      "ERP Software",
+      "CRM Development",
+      "HRMS Software",
       "Digital Gate Pass",
-      "ERP",
       "Custom Web Development",
       "Mobile App Development",
       "Business Automation",
+      "Cloud Solutions",
       "SEO",
       "Digital Marketing",
       "Branding",
     ],
+    brand: {
+      "@type": "Brand",
+      name: technologyBrand,
+      alternateName: ["AI IT Zone", "AIIT Zone", "AIITZone Technology"],
+      url: siteUrl,
+      logo: `${siteUrl}${siteLogo}`,
+      description: "AIITZone.com is Navjyoti's dedicated technology and digital solutions platform.",
+    },
     sameAs: [
       "https://www.linkedin.com/in/gurusharan-khurana-20225730/",
       "https://www.youtube.com/@navjyotiglobalsolutionspri5023",
@@ -137,15 +153,21 @@ export default function RootLayout({ children }: { children: ReactNode }) {
   const websiteSchema = {
     "@context": "https://schema.org",
     "@type": "WebSite",
-    name: brand,
-    alternateName: "AI IT Zone",
+    "@id": `${siteUrl}/#website`,
+    name: "Navjyoti Technology – AIITZone",
+    alternateName: [technologyBrand, "AI IT Zone", technologyDomain],
     url: siteUrl,
     inLanguage: "en-IN",
     publisher: {
-      "@type": "Organization",
-      name: brand,
-      legalName: brandLegal,
-      url: siteUrl,
+      "@id": `${siteUrl}/#organization`,
+    },
+    potentialAction: {
+      "@type": "SearchAction",
+      target: {
+        "@type": "EntryPoint",
+        urlTemplate: `${siteUrl}/search?q={search_term_string}`,
+      },
+      "query-input": "required name=search_term_string",
     },
   };
 

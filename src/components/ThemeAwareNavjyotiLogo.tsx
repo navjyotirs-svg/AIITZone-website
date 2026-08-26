@@ -28,7 +28,7 @@ export function ThemeAwareNavjyotiLogo({
       return (
         <Image
           src="/images/brand/navjyoti-logo-day.png"
-          alt="AIITZone"
+          alt="Navjyoti Global Solutions Pvt. Ltd. — AIITZone Technology Platform"
           fill
           className="theme-logo__image theme-logo__image--static"
           priority={priority}
@@ -41,7 +41,7 @@ export function ThemeAwareNavjyotiLogo({
       return (
         <Image
           src="/images/brand/navjyoti-logo-night-transparent.png"
-          alt="AIITZone"
+          alt="Navjyoti Global Solutions Pvt. Ltd. — AIITZone Technology Platform"
           fill
           className="theme-logo__image theme-logo__image--static"
           priority={priority}
@@ -54,7 +54,7 @@ export function ThemeAwareNavjyotiLogo({
       <>
         <Image
           src="/images/brand/navjyoti-logo-day.png"
-          alt="AIITZone"
+          alt="Navjyoti Global Solutions Pvt. Ltd. — AIITZone Technology Platform"
           fill
           className="theme-logo__image theme-logo__image--light"
           priority={priority}
@@ -89,7 +89,7 @@ export function ThemeAwareNavjyotiLogo({
     <Link 
       href="/"
       className={cn("theme-logo", `theme-logo--${variant}`, className)}
-      aria-label="AIITZone home"
+      aria-label="Navjyoti Technology – AIITZone home"
     >
       {renderContent()}
     </Link>

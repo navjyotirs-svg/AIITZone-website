@@ -28,9 +28,9 @@ import { DigitalGrowthSection } from "@/components/digital-growth/DigitalGrowthS
 const capabilityBadges = ["Custom-Built Solutions", "Scalable Architecture", "Dedicated Support", "Industry-Focused Delivery"];
 
 export const metadata: Metadata = createPageMetadata({
-  title: "AIITZone | AI, Software Development & Digital Solutions",
+  title: "Navjyoti Technology | Software, AI & Digital Solutions – AIITZone",
   description:
-    "AIITZone delivers AI solutions, enterprise software, HRMS, ERP, custom web and app development, digital automation, SEO and technology services for businesses in India and globally.",
+    "Navjyoti delivers software development, AI automation, ERP, CRM, HRMS, web and mobile solutions through AIITZone.com for businesses in Gurugram and beyond.",
   path: "/",
 });
 
@@ -43,14 +43,17 @@ export default function HomePage() {
           <div className="hero-copy max-w-3xl">
             <p className="hero-eyebrow">
               <span aria-hidden="true" />
-              AIITZone: Software Development Company in Gurugram
+              Navjyoti Technology — Software Development Company in Gurugram · AIITZone.com
             </p>
             <h1 className="hero-title text-balance font-display font-bold text-white">
-              <span>Empowering Businesses</span>
-              <span>Through <strong className="text-gradient font-bold">Smart Digital Solutions</strong></span>
+              <span>Navjyoti Technology Solutions</span>
+              <span>for <strong className="text-gradient font-bold">Modern Businesses</strong></span>
             </h1>
             <p className="hero-description">
-              At AIITZone, we design modern websites, enterprise software, ERP systems, mobile applications, and automation solutions for organisations across industries.
+              Through AIITZone.com, Navjyoti delivers software development, AI automation, ERP, CRM, HRMS, web and mobile solutions for businesses in Gurugram, Delhi NCR and across India.
+            </p>
+            <p className="mt-3 text-sm leading-6 text-slate-200/90">
+              AIITZone.com is Navjyoti Global Solutions Pvt. Ltd.&apos;s dedicated technology and digital solutions platform — enterprise software, AI agents, workflow automation and digital transformation for growing businesses. <span className="font-semibold text-white">AIITZone — Navjyoti&apos;s Technology Platform.</span>
             </p>
             <div className="hero-actions">
               <ButtonLink href="/book-demo" className="w-full sm:w-auto">Book Free Consultation</ButtonLink>

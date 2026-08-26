@@ -20,30 +20,52 @@ RewriteCond %{HTTP_HOST} ^navjyotitechnologies\.com$ [OR]
 RewriteCond %{HTTP_HOST} ^www\.navjyotitechnologies\.com$ [NC]
 RewriteRule ^(.*)$ https://aiitzone.com/$1 [R=301,L]
 
-# Do not route real files/directories
-RewriteCond %{REQUEST_FILENAME} -f [OR]
-RewriteCond %{REQUEST_FILENAME} -d
+# Serve real files/directories directly (assets, _next, images, etc.)
+RewriteCond %{REQUEST_FILENAME} -f
 RewriteRule ^ - [L]
 
 # Preserve PHP API routes -> route to backend
 # In GoDaddy, /api is physically present inside public_html/api (copy/symlink of backend/api)
 RewriteRule ^api/ - [L]
 
-# Static SPA fallback: serve static HTML for client-side portal routes
-# Next.js static export creates [route].html files
+# TrailingSlash export (next.config trailingSlash:true) produces /route/index.html
+# For clean URLs like /services or /services/website-development:
+# If %{REQUEST_FILENAME} is a directory with index.html, DirectoryIndex will serve it.
+# But ensure non-trailing clean URL maps to its index.html when mod_dir does not kick in:
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{DOCUMENT_ROOT}/$1/index.html -f
+RewriteRule ^(.*)$ /$1/index.html [L]
+
+# Legacy flat HTML fallback (during transition, if any old flat files remain)
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d
 RewriteCond %{DOCUMENT_ROOT}/$1.html -f
 RewriteRule ^(.*)$ /$1.html [L]
 
-# Handle Next.js dynamic catch-all client routes (like /my-products/xyz)
+# Handle Next.js dynamic catch-all client routes (like /my-products/xyz) - trailingSlash true uses directory index
 RewriteCond %{REQUEST_URI} ^/my-products/
+RewriteCond %{DOCUMENT_ROOT}/my-products/index.html -f
+RewriteRule ^(.*)$ /my-products/index.html [L]
+
+RewriteCond %{REQUEST_URI} ^/customer/access/
+RewriteCond %{DOCUMENT_ROOT}/customer/access/index.html -f
+RewriteRule ^(.*)$ /customer/access/index.html [L]
+
+RewriteCond %{REQUEST_URI} ^/payment/success/
+RewriteCond %{DOCUMENT_ROOT}/payment/success/index.html -f
+RewriteRule ^(.*)$ /payment/success/index.html [L]
+
+# Also support legacy flat fallbacks for those same routes
+RewriteCond %{REQUEST_URI} ^/my-products/
+RewriteCond %{DOCUMENT_ROOT}/my-products.html -f
 RewriteRule ^(.*)$ /my-products.html [L]
 
 RewriteCond %{REQUEST_URI} ^/customer/access/
+RewriteCond %{DOCUMENT_ROOT}/customer/access.html -f
 RewriteRule ^(.*)$ /customer/access.html [L]
 
 RewriteCond %{REQUEST_URI} ^/payment/success/
+RewriteCond %{DOCUMENT_ROOT}/payment/success.html -f
 RewriteRule ^(.*)$ /payment/success.html [L]
 
 </IfModule>

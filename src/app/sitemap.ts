@@ -61,11 +61,16 @@ const solutionLandingRoutes: string[] = [
   "/solutions/restaurant-management",
 ];
 
+function withTrailingSlash(url: string): string {
+  if (url === siteUrl) return `${siteUrl}/`;
+  return url.endsWith("/") ? url : `${url}/`;
+}
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const today = new Date();
 
   const staticEntries: MetadataRoute.Sitemap = staticRoutes.map((route) => ({
-    url: route === "" ? siteUrl : `${siteUrl}/${route}`,
+    url: route === "" ? `${siteUrl}/` : withTrailingSlash(`${siteUrl}/${route}`),
     lastModified: today,
     changeFrequency: "weekly",
     priority: route === "" ? 1 : 0.8,
@@ -73,7 +78,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const serviceLandingEntries: MetadataRoute.Sitemap = serviceLandingRoutes.map(
     (route) => ({
-      url: `${siteUrl}${route}`,
+      url: withTrailingSlash(`${siteUrl}${route}`),
       lastModified: today,
       changeFrequency: "monthly",
       priority: 0.7,
@@ -82,7 +87,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const solutionLandingEntries: MetadataRoute.Sitemap = solutionLandingRoutes.map(
     (route) => ({
-      url: `${siteUrl}${route}`,
+      url: withTrailingSlash(`${siteUrl}${route}`),
       lastModified: today,
       changeFrequency: "monthly",
       priority: 0.7,
@@ -90,42 +95,42 @@ export default function sitemap(): MetadataRoute.Sitemap {
   );
 
   const packageEntries: MetadataRoute.Sitemap = BUSINESS_PACKAGES.map((pkg) => ({
-    url: `${siteUrl}${pkg.route}`,
+    url: withTrailingSlash(`${siteUrl}${pkg.route}`),
     lastModified: today,
     changeFrequency: "monthly",
     priority: 0.8,
   }));
 
   const serviceEntries: MetadataRoute.Sitemap = allServicePageData.map((service) => ({
-    url: `${siteUrl}/services/${service.slug}`,
+    url: withTrailingSlash(`${siteUrl}/services/${service.slug}`),
     lastModified: today,
     changeFrequency: "monthly",
     priority: 0.7,
   }));
 
   const solutionEntries: MetadataRoute.Sitemap = allSolutionPageData.map((solution) => ({
-    url: `${siteUrl}/solutions/${solution.slug}`,
+    url: withTrailingSlash(`${siteUrl}/solutions/${solution.slug}`),
     lastModified: today,
     changeFrequency: "monthly",
     priority: 0.7,
   }));
 
   const industryEntries: MetadataRoute.Sitemap = allIndustryPageData.map((industry) => ({
-    url: `${siteUrl}/industries/${industry.slug}`,
+    url: withTrailingSlash(`${siteUrl}/industries/${industry.slug}`),
     lastModified: today,
     changeFrequency: "monthly",
     priority: 0.7,
   }));
 
   const blogEntries: MetadataRoute.Sitemap = blogPosts.map((post) => ({
-    url: `${siteUrl}/blog/${post.slug}`,
+    url: withTrailingSlash(`${siteUrl}/blog/${post.slug}`),
     lastModified: today,
     changeFrequency: "monthly",
     priority: 0.6,
   }));
 
   const documentationEntries: MetadataRoute.Sitemap = documentationArticles.map((article) => ({
-    url: `${siteUrl}/resources/documentation/${article.slug}`,
+    url: withTrailingSlash(`${siteUrl}/resources/documentation/${article.slug}`),
     lastModified: today,
     changeFrequency: "monthly",
     priority: 0.6,

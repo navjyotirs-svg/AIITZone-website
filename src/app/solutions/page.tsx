@@ -10,9 +10,9 @@ import { allSolutionPageData } from "@/data/solutions/solutionsIndex";
 import { solutionsMenu } from "@/data/navigation/solutionsMenu";
 
 export const metadata: Metadata = createPageMetadata({
-  title: "Solutions",
+  title: "Business Software Solutions & Platforms | Navjyoti Technology – AIITZone",
   description:
-    "Ready-to-configure software platforms for hospitality, education, healthcare, enterprise operations, and AI — with modules, integrations, and reporting you can customize.",
+    "Navjyoti's ready-to-configure platforms through AIITZone.com — hospitality, education ERP, healthcare, enterprise operations, HRMS and AI assistants with custom modules and integrations.",
   path: "/solutions",
 });
 

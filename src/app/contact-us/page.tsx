@@ -3,9 +3,9 @@ import { ContactPageClient } from "@/components/contact/ContactPageClient";
 import { createPageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = createPageMetadata({
-  title: "Contact Us",
+  title: "Contact Navjyoti Technology – AIITZone | Gurugram",
   description:
-    "Get in touch with AIITZone (Navjyoti Global Solutions Pvt. Ltd.) in Gurugram, Haryana. Contact us for AI solutions, custom web development, ERP, CRM, mobile apps and digital growth.",
+    "Contact Navjyoti Global Solutions Pvt. Ltd. (AIITZone.com) in Gurugram, Haryana for software development, AI, ERP, CRM, HRMS, web and mobile solutions. Book a demo or request a quote.",
   path: "/contact-us",
 });
 

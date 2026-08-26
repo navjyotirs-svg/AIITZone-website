@@ -4,9 +4,9 @@ import { createPageMetadata } from "@/lib/seo";
 import { services } from "@/data/siteData";
 
 export const metadata: Metadata = createPageMetadata({
-  title: "Software Development Services",
+  title: "Software Development Services in Gurugram | Navjyoti Technology",
   description:
-    "Website development, ecommerce, ERP, CRM, POS, HRMS, inventory, mobile app, AI, automation, SEO, and custom software services.",
+    "Navjyoti delivers software development services through AIITZone.com — website, e-commerce, ERP, CRM, HRMS, POS, mobile apps, AI automation and custom software for businesses in Gurugram, Delhi NCR and across India.",
   path: "/services",
 });
 

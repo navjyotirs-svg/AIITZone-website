@@ -31,11 +31,14 @@ export function Footer() {
       <div className="section-shell grid gap-10 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-[1.5fr_1fr_1fr_1fr_1fr_1fr]">
         <div className="min-w-0">
           <ThemeAwareNavjyotiLogo variant="footer" className="mb-4" />
-          <p className="text-sm text-[var(--text-muted)] dark:text-slate-400">{company.mission}</p>
+          <p className="text-sm font-semibold text-[var(--text-primary)] dark:text-white">Navjyoti — Enterprise Software, AI &amp; Digital Solutions</p>
+          <p className="mt-1 text-sm text-[var(--text-muted)] dark:text-slate-400">Technology platform: <span className="font-semibold text-[var(--accent-secondary)]">AIITZone.com</span> — A technology initiative of Navjyoti Global Solutions Pvt. Ltd.</p>
+          <p className="mt-2 text-sm text-[var(--text-muted)] dark:text-slate-400">{company.mission} Serving Gurugram (Gurgaon), Delhi NCR and India.</p>
           <div className="mt-4 space-y-3 text-sm text-[var(--text-secondary)] dark:text-slate-300">
 
             <p className="flex gap-2"><Phone className="h-4 w-4 shrink-0 text-[var(--accent-secondary)]" /> {company.phone}</p>
             <p className="flex gap-2"><Mail className="h-4 w-4 shrink-0 text-[var(--accent-secondary)]" /> {company.email}</p>
+            <p className="text-xs text-[var(--text-muted)]">Gurugram, Haryana, India — 122003</p>
           </div>
           <SocialMediaLinks />
         </div>
@@ -54,7 +57,8 @@ export function Footer() {
         />
       </div>
       <div className="section-shell mt-10 flex flex-col gap-3 border-t border-[var(--border-subtle)] pt-6 text-sm text-[var(--text-muted)] dark:border-white/10 dark:text-slate-400 md:flex-row md:items-center md:justify-between">
-        <p>© 2026 {company.name}. All rights reserved.</p>
+        <p>© 2026 Navjyoti Global Solutions Pvt. Ltd. — Technology platform: AIITZone.com. All rights reserved.</p>
+        <p className="text-xs">AIITZone is Navjyoti&apos;s dedicated technology and digital solutions platform.</p>
       </div>
     </footer>
   );

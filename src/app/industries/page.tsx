@@ -4,9 +4,9 @@ import { createPageMetadata } from "@/lib/seo";
 import "@/components/industries/industry-card.css";
 
 export const metadata: Metadata = createPageMetadata({
-  title: "Industries",
+  title: "Industry Software Solutions | Navjyoti Technology – AIITZone",
   description:
-    "Industry software for restaurants, hotels, schools, colleges, universities, hospitals, clinics, and manufacturing built around real operating workflows.",
+    "Navjyoti delivers industry software through AIITZone.com for restaurants, hotels, schools, colleges, universities, hospitals, clinics and manufacturing — built around real operational workflows in Gurugram and beyond.",
   path: "/industries",
 });
 

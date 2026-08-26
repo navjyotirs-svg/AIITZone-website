@@ -3,27 +3,34 @@ const envUrl = process.env.NEXT_PUBLIC_SITE_URL?.trim();
 /** Single canonical Production hostname (non-www). All canonicals, sitemap, robots and OG URLs derive from this. */
 export const siteUrl = stripTrailingSlashUrl(envUrlOrFallback(envUrl));
 
-export const brand = "AIITZone";
+export const brand = "Navjyoti";
+
+export const technologyBrand = "AIITZone";
+export const technologyDomain = "AIITZone.com";
 
 export const brandLegal = "Navjyoti Global Solutions Pvt. Ltd.";
 
-export const brandShort = "AIITZone";
+export const brandShort = "Navjyoti";
 
-export const tagline = "AI, Software & Digital Solutions";
+export const tagline = "Enterprise Software, AI & Digital Solutions";
+export const technologyTagline = "AI, Software & Digital Solutions";
 
 export const defaultOgImage = "/images/custom-software-development-premium.webp";
-export const defaultOgImageAlt = `${brand} — AI, Software & Digital Solutions`;
+export const defaultOgImageAlt = `Navjyoti Technology – AIITZone — Enterprise Software, AI & Digital Solutions`;
 
-// Centralized site configuration — single source for domain/brand (STEP 2)
+// Centralized site configuration — single source for domain/brand
+// MASTER BRAND: Navjyoti | TECHNOLOGY PLATFORM: AIITZone.com
 export const siteConfig = {
-  siteName: brand,
+  siteName: "Navjyoti Technology – AIITZone",
   siteUrl,
   brandName: brand,
+  technologyBrand,
+  technologyDomain,
   brandLegal,
   canonicalBase: siteUrl,
-  defaultTitle: `${brand} | AIITZone Software Development & Digital Solutions`,
+  defaultTitle: `Navjyoti Technology | Software, AI & Digital Solutions – AIITZone`,
   defaultDescription:
-    "Welcome to AIITZone. AIITZone delivers AI solutions, enterprise software, HRMS, ERP, custom web and app development, digital automation, SEO and technology services for businesses in India and globally.",
+    "Navjyoti delivers software development, AI automation, ERP, CRM, HRMS, web and mobile solutions through AIITZone.com for businesses in Gurugram and beyond.",
 } as const;
 
 export const companyContact = {
@@ -54,6 +61,13 @@ export function absoluteUrl(path = "/") {
   return `${siteUrl}${p === "/" ? "" : p}`;
 }
 
+function ensureTrailingSlash(p: string): string {
+  if (p === "/") return p;
+  // Do not add slash to file-like paths (.xml, .txt, .ico, etc) or api
+  if (/\.[a-z0-9]+$/i.test(p)) return p;
+  return p.endsWith("/") ? p : `${p}/`;
+}
+
 export type PageSeoOptions = {
   title: string;
   description: string;
@@ -77,7 +91,9 @@ export function createPageMetadata({
   ogType = "website",
   noIndex = false,
 }: PageSeoOptions): import("next").Metadata {
-  const canonicalPath = path === "/" ? "/" : path.startsWith("/") ? path : `/${path}`;
+  const rawPath = path === "/" ? "/" : path.startsWith("/") ? path : `/${path}`;
+  // Trailing slash canonical strategy (matches next.config trailingSlash:true + Apache DirectoryIndex)
+  const canonicalPath = ensureTrailingSlash(rawPath);
   const canonical = absoluteUrl(canonicalPath);
   const image = ogImage.startsWith("http") ? ogImage : absoluteUrl(ogImage);
 
@@ -90,7 +106,7 @@ export function createPageMetadata({
       title,
       description,
       url: canonical,
-      siteName: brand,
+      siteName: "Navjyoti Technology – AIITZone",
       locale: "en_IN",
       type: ogType,
       images: [{ url: image, width: 1200, height: 630, alt: defaultOgImageAlt }],
