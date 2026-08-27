@@ -15,9 +15,9 @@ export const metadata: Metadata = createPageMetadata({
 export default function AboutPage() {
   return (
     <MarketingPage
-      eyebrow="About Navjyoti & AIITZone"
-      title="Navjyoti Technology & Digital Solutions — Powered through AIITZone.com"
-      description="AIITZone.com is Navjyoti Global Solutions Pvt. Ltd.'s dedicated technology and digital solutions platform. Navjyoti has built its presence across business, technology and social-impact initiatives — AIITZone showcases and delivers our software development, AI automation, ERP, CRM, HRMS, web and mobile solutions for businesses in Gurugram, Gurgaon, Delhi NCR and across India."
+      eyebrow="About AIITZone by Navjyoti"
+      title="About AIITZone — Navjyoti's Technology & Digital Solutions Platform"
+      description="AIITZone is Navjyoti's technology and digital solutions platform. Learn who Navjyoti is, what AIITZone delivers, and how the platform delivers enterprise software, AI, ERP, HRMS, web, mobile and automation for businesses in Gurugram and India."
     >
       <MotionSection className="py-20">
         <div className="section-shell grid gap-10 lg:grid-cols-[0.85fr_1.15fr] lg:items-start">

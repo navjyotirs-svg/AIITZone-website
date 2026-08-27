@@ -28,9 +28,9 @@ import { DigitalGrowthSection } from "@/components/digital-growth/DigitalGrowthS
 const capabilityBadges = ["Custom-Built Solutions", "Scalable Architecture", "Dedicated Support", "Industry-Focused Delivery"];
 
 export const metadata: Metadata = createPageMetadata({
-  title: "Navjyoti Technology | Software, AI & Digital Solutions – AIITZone",
+  title: "AIITZone by Navjyoti | Software, AI & Digital Solutions",
   description:
-    "Navjyoti delivers software development, AI automation, ERP, CRM, HRMS, web and mobile solutions through AIITZone.com for businesses in Gurugram and beyond.",
+    "AIITZone is Navjyoti's technology platform for custom software development, AI solutions, ERP, HRMS, web applications, mobile apps and business automation.",
   path: "/",
 });
 
@@ -43,10 +43,10 @@ export default function HomePage() {
           <div className="hero-copy max-w-3xl">
             <p className="hero-eyebrow">
               <span aria-hidden="true" />
-              Navjyoti Technology — Software Development Company in Gurugram · AIITZone.com
+              AIITZone by Navjyoti — Enterprise Software, AI & Digital Solutions · aiitzone.com
             </p>
             <h1 className="hero-title text-balance font-display font-bold text-white">
-              <span>Navjyoti Technology Solutions</span>
+              <span>AIITZone by Navjyoti</span>
               <span>for <strong className="text-gradient font-bold">Modern Businesses</strong></span>
             </h1>
             <p className="hero-description">

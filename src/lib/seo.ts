@@ -16,21 +16,22 @@ export const tagline = "Enterprise Software, AI & Digital Solutions";
 export const technologyTagline = "AI, Software & Digital Solutions";
 
 export const defaultOgImage = "/images/custom-software-development-premium.webp";
-export const defaultOgImageAlt = `Navjyoti Technology – AIITZone — Enterprise Software, AI & Digital Solutions`;
+export const defaultOgImageAlt = `AIITZone by Navjyoti — Enterprise Software, AI & Digital Solutions`;
 
 // Centralized site configuration — single source for domain/brand
-// MASTER BRAND: Navjyoti | TECHNOLOGY PLATFORM: AIITZone.com
+// MASTER BRAND: Navjyoti | TECHNOLOGY PROPERTY: AIITZone (distinct brand, aiitzone.com)
+// WebSite = AIITZone (distinct), Organization = Navjyoti Global Solutions Pvt. Ltd. with brand AIITZone
 export const siteConfig = {
-  siteName: "Navjyoti Technology – AIITZone",
+  siteName: "AIITZone",
   siteUrl,
   brandName: brand,
   technologyBrand,
   technologyDomain,
   brandLegal,
   canonicalBase: siteUrl,
-  defaultTitle: `Navjyoti Technology | Software, AI & Digital Solutions – AIITZone`,
+  defaultTitle: `AIITZone by Navjyoti | Software, AI & Digital Solutions`,
   defaultDescription:
-    "Navjyoti delivers software development, AI automation, ERP, CRM, HRMS, web and mobile solutions through AIITZone.com for businesses in Gurugram and beyond.",
+    "AIITZone is Navjyoti's technology platform for custom software development, AI solutions, ERP, HRMS, web applications, mobile apps and business automation.",
 } as const;
 
 export const companyContact = {
@@ -106,7 +107,7 @@ export function createPageMetadata({
       title,
       description,
       url: canonical,
-      siteName: "Navjyoti Technology – AIITZone",
+      siteName: "AIITZone",
       locale: "en_IN",
       type: ogType,
       images: [{ url: image, width: 1200, height: 630, alt: defaultOgImageAlt }],

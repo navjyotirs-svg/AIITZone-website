@@ -6,18 +6,18 @@
  */
 
 export const siteConfig = {
-  siteName: "Navjyoti Technology – AIITZone",
+  siteName: "AIITZone",
   siteUrl: "https://aiitzone.com",
   canonicalBase: "https://aiitzone.com",
   brandName: "Navjyoti",
   technologyBrand: "AIITZone",
   technologyDomain: "AIITZone.com",
   brandLegal: "Navjyoti Global Solutions Pvt. Ltd.",
-  alternateNames: ["Navjyoti", "Navjyoti Technology", "Navjyoti IT", "AIITZone", "AI IT Zone"],
+  alternateNames: ["AI IT Zone", "AIITZone by Navjyoti", "aiitzone.com"],
   tagline: "Enterprise Software, AI & Digital Solutions",
-  defaultTitle: "Navjyoti Technology | Software, AI & Digital Solutions – AIITZone",
+  defaultTitle: "AIITZone by Navjyoti | Software, AI & Digital Solutions",
   defaultDescription:
-    "Navjyoti delivers software development, AI automation, ERP, CRM, HRMS, web and mobile solutions through AIITZone.com for businesses in Gurugram and beyond.",
+    "AIITZone is Navjyoti's technology platform for custom software development, AI solutions, ERP, HRMS, web applications, mobile apps and business automation.",
   locale: "en_IN",
   ogImage: "/images/custom-software-development-premium.webp",
   themeColor: { light: "#ffffff", dark: "#020617" },
