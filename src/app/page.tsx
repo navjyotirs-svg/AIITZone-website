@@ -55,6 +55,9 @@ export default function HomePage() {
             <p className="mt-3 text-sm leading-6 text-slate-200/90">
               AIITZone.com is Navjyoti Global Solutions Pvt. Ltd.&apos;s dedicated technology and digital solutions platform — enterprise software, AI agents, workflow automation and digital transformation for growing businesses. <span className="font-semibold text-white">AIITZone — Navjyoti&apos;s Technology Platform.</span>
             </p>
+            <p id="entity-definition" className="mt-4 text-sm leading-6 text-slate-200/80">
+              AIITZone is Navjyoti&apos;s technology and digital solutions platform for enterprise software, AI, web applications, ERP, HRMS, automation and industry-specific digital solutions.
+            </p>
             <div className="hero-actions">
               <ButtonLink href="/book-demo" className="w-full sm:w-auto">Book Free Consultation</ButtonLink>
               <ButtonLink href="/request-quote" variant="secondary" className="w-full sm:w-auto">Request Quote</ButtonLink>

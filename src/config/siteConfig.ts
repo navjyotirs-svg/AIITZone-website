@@ -1,20 +1,23 @@
 /**
- * Centralized site configuration — AIITZone (STEP 2)
+ * Centralized site configuration — Navjyoti Technology via AIITZone.com
  * Single source for canonical domain, brand, and SEO defaults.
- * All metadata, sitemap, robots, OG, and schema should derive from here via `src/lib/seo.ts`.
+ * Master brand: NAVJYOTI | Technology platform: AIITZone.com
+ * All metadata, sitemap, robots, OG, and schema derive via `src/lib/seo.ts` and must match docs/seo/entity-fact-sheet.md
  */
 
 export const siteConfig = {
-  siteName: "AIITZone",
+  siteName: "Navjyoti Technology – AIITZone",
   siteUrl: "https://aiitzone.com",
   canonicalBase: "https://aiitzone.com",
-  brandName: "AIITZone",
+  brandName: "Navjyoti",
+  technologyBrand: "AIITZone",
+  technologyDomain: "AIITZone.com",
   brandLegal: "Navjyoti Global Solutions Pvt. Ltd.",
-  alternateNames: ["AI IT Zone", "AIIT Zone", "aiitzone"],
-  tagline: "AI, Software & Digital Solutions",
-  defaultTitle: "AIITZone | AI, Software Development & Digital Solutions",
+  alternateNames: ["Navjyoti", "Navjyoti Technology", "Navjyoti IT", "AIITZone", "AI IT Zone"],
+  tagline: "Enterprise Software, AI & Digital Solutions",
+  defaultTitle: "Navjyoti Technology | Software, AI & Digital Solutions – AIITZone",
   defaultDescription:
-    "AIITZone delivers AI solutions, enterprise software, HRMS, ERP, custom web and app development, digital automation, SEO and technology services for businesses in India and globally.",
+    "Navjyoti delivers software development, AI automation, ERP, CRM, HRMS, web and mobile solutions through AIITZone.com for businesses in Gurugram and beyond.",
   locale: "en_IN",
   ogImage: "/images/custom-software-development-premium.webp",
   themeColor: { light: "#ffffff", dark: "#020617" },
