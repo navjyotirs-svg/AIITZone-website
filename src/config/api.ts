@@ -24,6 +24,7 @@ export const API_CONFIG = {
     CONTACT_SUBMIT: "/contact/submit.php",
     DEMO_REQUEST: "/demo/request.php",
     PRICING_REQUEST: "/pricing/request.php",
+    CHAT_ASK: "/chat/ask.php",
     HEALTH: "/health.php"
   }
 };

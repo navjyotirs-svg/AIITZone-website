@@ -4,6 +4,7 @@ import Script from "next/script";
 import type { ReactNode } from "react";
 import { Footer } from "@/components/Footer";
 import { FloatingActions } from "@/components/FloatingActions";
+import { AIChatbot } from "@/components/chatbot/AIChatbot";
 import { Navbar } from "@/components/Navbar";
 import { BannerPopup } from "@/components/BannerPopup";
 import { RouteInteractionProvider } from "@/components/RouteInteractionProvider";
@@ -239,6 +240,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
               <Footer />
               <BannerPopup />
               <FloatingActions />
+              <AIChatbot />
             </RouteInteractionProvider>
           </CustomerAuthProvider>
         </ThemeProvider>

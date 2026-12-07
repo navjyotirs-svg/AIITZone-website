@@ -1,0 +1,15 @@
+{
+    "name": "ngspl/chat-sdk",
+    "description": "Isolated dependencies for the AIITZone AI assistant endpoint (api/chat). Kept separate from backend/vendor so its PHP 8.2 requirement never affects payment, contact or customer endpoints.",
+    "type": "project",
+    "require": {
+        "php": ">=8.2",
+        "anthropic-ai/sdk": "^1.17",
+        "guzzlehttp/guzzle": "^7"
+    },
+    "config": {
+        "allow-plugins": {
+            "php-http/discovery": true
+        }
+    }
+}
